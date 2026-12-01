@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+/tmp/
+__pycache__/
+# Amtliche historische Originale sind lokal separat aufbewahrt und über das
+# enthaltene Quelleninventar/den Builder reproduzierbar herunterladbar.
+/docs/regulations/history/pdf/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Native builds, release packages and local user files
+/src-tauri/target/
+/src-tauri/gen/
+/release/*
+!/release/README.md
+/docs/regulations/**/*.pdf
+/docs/regulations/history/*.doc
+/docs/regulations/history/*.txt
+*.studienplan.json
+*.studyplan.json
+.env*
+*.p12
+*.pfx
+*.pem
+*.key

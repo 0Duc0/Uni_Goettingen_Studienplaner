@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "programs": [
+    "WINF-Goettingen-Option-A-B.studiengang",
+    "BWL-Goettingen-Option-A-B.studiengang",
+    "VWL-Goettingen-BSc-2026.studiengang",
+    "Wirtschaftspaedagogik-Goettingen-BA.studiengang",
+    "Sustainable-Development-Studies-Goettingen-BA.studiengang",
+    "Moderne-Sinologie-Goettingen-BA.studiengang",
+    "2FBA-Chinesisch-als-Fremdsprache-Goettingen.studiengang",
+    "2FBA-Erdkunde-Goettingen.studiengang",
+    "2FBA-Ostasienwissenschaft-ModChina-Goettingen.studiengang",
+    "2FBA-Sport-Sportwissenschaften-Goettingen.studiengang",
+    "2FBA-Volkswirtschaftslehre-Goettingen.studiengang",
+    "2FBA-Profil-Lehramt-Goettingen.studiengang",
+    "2FBA-Profil-Studium-Generale-Goettingen.studiengang"
+  ]
+}

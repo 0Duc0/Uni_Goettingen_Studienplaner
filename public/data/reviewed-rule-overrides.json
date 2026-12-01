@@ -1,0 +1,1877 @@
+{
+    "goe-ba-sustainable-development-studies": {
+        "focuses": [
+            {
+                "id": "entwicklungs-oekonomik",
+                "name": "Entwicklungsökonomik",
+                "replacesAreas": [
+                    "Schwerpunkt",
+                    "Sustainable Development Studies / Schwerpunkt"
+                ],
+                "areas": [
+                    {
+                        "id": "focus-entwicklungs-oekonomik",
+                        "name": "Schwerpunkt Entwicklungsökonomik",
+                        "minCredits": 48,
+                        "maxCredits": 48,
+                        "selectors": [
+                            "code:B.WIWI-VWL.0006",
+                            "code:B.WIWI-VWL.0007",
+                            "code:B.Geg.08",
+                            "code:B.WIWI-QMW.0014",
+                            "code:B.WIWI-SDS.0006",
+                            "code:B.WIWI-SDS.0007",
+                            "code:B.WIWI-VWL.0069",
+                            "code:B.WIWI-VWL.0079",
+                            "code:B.WIWI-VWL.0085",
+                            "code:B.WIWI-VWL.0091",
+                            "code:B.WIWI-VWL.0092",
+                            "code:B.WIWI-VWL.0097",
+                            "code:B.WIWI-VWL.0098",
+                            "code:B.WIWI-VWL.0103",
+                            "code:B.WIWI-VWL.0104",
+                            "code:B.WIWI-VWL.0105",
+                            "code:B.WIWI-VWL.0111",
+                            "code:B.WIWI-VWL.0112",
+                            "code:B.WIWI-VWL.0115",
+                            "code:B.WIWI-VWL.0117",
+                            "code:B.WIWI-VWL.0118",
+                            "code:B.WIWI-VWL.0123",
+                            "code:B.WIWI-VWL.0124"
+                        ],
+                        "requiredGroups": [
+                            [
+                                "B.WIWI-VWL.0006"
+                            ],
+                            [
+                                "B.WIWI-VWL.0007"
+                            ]
+                        ]
+                    }
+                ],
+                "areasByVariant": {
+                    "OPTION_A_UEBERGANG": [
+                        {
+                            "id": "focus-entwicklungs-oekonomik",
+                            "name": "Schwerpunkt Entwicklungsökonomik",
+                            "minCredits": 48,
+                            "maxCredits": 54,
+                            "selectors": [
+                                "code:B.WIWI-VWL.0006",
+                                "code:B.WIWI-VWL.0007",
+                                "code:B.Geg.08",
+                                "code:B.WIWI-QMW.0014",
+                                "code:B.WIWI-SDS.0006",
+                                "code:B.WIWI-SDS.0007",
+                                "code:B.WIWI-SDS.0014",
+                                "code:B.WIWI-VWL.0069",
+                                "code:B.WIWI-VWL.0079",
+                                "code:B.WIWI-VWL.0085",
+                                "code:B.WIWI-VWL.0091",
+                                "code:B.WIWI-VWL.0092",
+                                "code:B.WIWI-VWL.0097",
+                                "code:B.WIWI-VWL.0098",
+                                "code:B.WIWI-VWL.0103",
+                                "code:B.WIWI-VWL.0104",
+                                "code:B.WIWI-VWL.0105",
+                                "code:B.WIWI-VWL.0111",
+                                "code:B.WIWI-VWL.0112",
+                                "code:B.WIWI-VWL.0115",
+                                "code:B.WIWI-VWL.0117",
+                                "code:B.WIWI-VWL.0118",
+                                "code:B.WIWI-VWL.0123",
+                                "code:B.WIWI-VWL.0124"
+                            ],
+                            "requiredGroups": [
+                                [
+                                    "B.WIWI-VWL.0006"
+                                ],
+                                [
+                                    "B.WIWI-VWL.0007"
+                                ]
+                            ]
+                        }
+                    ],
+                    "OPTION_B_NEU": [
+                        {
+                            "id": "focus-entwicklungs-oekonomik",
+                            "name": "Schwerpunkt Entwicklungsökonomik",
+                            "minCredits": 48,
+                            "maxCredits": 48,
+                            "selectors": [
+                                "code:B.WIWI-VWL.0006",
+                                "code:B.WIWI-VWL.0007",
+                                "code:B.Geg.08",
+                                "code:B.WIWI-QMW.0014",
+                                "code:B.WIWI-SDS.0006",
+                                "code:B.WIWI-SDS.0007",
+                                "code:B.WIWI-VWL.0069",
+                                "code:B.WIWI-VWL.0079",
+                                "code:B.WIWI-VWL.0085",
+                                "code:B.WIWI-VWL.0091",
+                                "code:B.WIWI-VWL.0092",
+                                "code:B.WIWI-VWL.0097",
+                                "code:B.WIWI-VWL.0098",
+                                "code:B.WIWI-VWL.0103",
+                                "code:B.WIWI-VWL.0104",
+                                "code:B.WIWI-VWL.0105",
+                                "code:B.WIWI-VWL.0111",
+                                "code:B.WIWI-VWL.0112",
+                                "code:B.WIWI-VWL.0115",
+                                "code:B.WIWI-VWL.0117",
+                                "code:B.WIWI-VWL.0118",
+                                "code:B.WIWI-VWL.0123",
+                                "code:B.WIWI-VWL.0124"
+                            ],
+                            "requiredGroups": [
+                                [
+                                    "B.WIWI-VWL.0006"
+                                ],
+                                [
+                                    "B.WIWI-VWL.0007"
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                "creditPoolsByVariant": {
+                    "OPTION_A_UEBERGANG": [
+                        {
+                            "id": "sds-focus",
+                            "name": "Gewählter SDS-Schwerpunkt",
+                            "areaIds": [
+                                "focus-entwicklungs-oekonomik"
+                            ],
+                            "minCredits": 48,
+                            "maxCredits": 54
+                        }
+                    ],
+                    "OPTION_B_NEU": [
+                        {
+                            "id": "sds-focus",
+                            "name": "Gewählter SDS-Schwerpunkt",
+                            "areaIds": [
+                                "focus-entwicklungs-oekonomik"
+                            ],
+                            "minCredits": 48,
+                            "maxCredits": 48
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "globalisierung",
+                "name": "Globalisierung",
+                "replacesAreas": [
+                    "Schwerpunkt",
+                    "Sustainable Development Studies / Schwerpunkt"
+                ],
+                "areas": [
+                    {
+                        "id": "focus-globalisierung",
+                        "name": "Schwerpunkt Globalisierung",
+                        "minCredits": 48,
+                        "maxCredits": 48,
+                        "selectors": [
+                            "code:B.WIWI-VWL.0005",
+                            "code:B.WIWI-VWL.0007",
+                            "code:B.Geg.08",
+                            "code:B.Pol.800",
+                            "code:B.WIWI-QMW.0014",
+                            "code:B.WIWI-SDS.0006",
+                            "code:B.WIWI-SDS.0008",
+                            "code:B.WIWI-VWL.0059",
+                            "code:B.WIWI-VWL.0070",
+                            "code:B.WIWI-VWL.0076",
+                            "code:B.WIWI-VWL.0081",
+                            "code:B.WIWI-VWL.0089",
+                            "code:B.WIWI-VWL.0093",
+                            "code:B.WIWI-VWL.0094",
+                            "code:B.WIWI-VWL.0095",
+                            "code:B.WIWI-VWL.0096",
+                            "code:B.WIWI-VWL.0099",
+                            "code:B.WIWI-VWL.0100",
+                            "code:B.WIWI-VWL.0104",
+                            "code:B.WIWI-VWL.0107",
+                            "code:B.WIWI-VWL.0108",
+                            "code:B.WIWI-VWL.0109",
+                            "code:B.WIWI-VWL.0110",
+                            "code:B.WIWI-VWL.0115",
+                            "code:B.WIWI-VWL.0116",
+                            "code:B.WIWI-VWL.0117",
+                            "code:B.WIWI-VWL.0118",
+                            "code:B.WIWI-VWL.0119",
+                            "code:B.WIWI-VWL.0125",
+                            "code:B.WIWI-VWL.0126"
+                        ],
+                        "requiredGroups": [
+                            [
+                                "B.WIWI-VWL.0005"
+                            ],
+                            [
+                                "B.WIWI-VWL.0007"
+                            ]
+                        ]
+                    }
+                ],
+                "areasByVariant": {
+                    "OPTION_A_UEBERGANG": [
+                        {
+                            "id": "focus-globalisierung",
+                            "name": "Schwerpunkt Globalisierung",
+                            "minCredits": 48,
+                            "maxCredits": 54,
+                            "selectors": [
+                                "code:B.WIWI-VWL.0005",
+                                "code:B.WIWI-VWL.0007",
+                                "code:B.Geg.08",
+                                "code:B.Pol.800",
+                                "code:B.WIWI-QMW.0014",
+                                "code:B.WIWI-SDS.0006",
+                                "code:B.WIWI-SDS.0008",
+                                "code:B.WIWI-VWL.0059",
+                                "code:B.WIWI-VWL.0070",
+                                "code:B.WIWI-VWL.0076",
+                                "code:B.WIWI-VWL.0081",
+                                "code:B.WIWI-VWL.0089",
+                                "code:B.WIWI-VWL.0093",
+                                "code:B.WIWI-VWL.0094",
+                                "code:B.WIWI-VWL.0095",
+                                "code:B.WIWI-VWL.0096",
+                                "code:B.WIWI-VWL.0099",
+                                "code:B.WIWI-VWL.0100",
+                                "code:B.WIWI-VWL.0104",
+                                "code:B.WIWI-VWL.0107",
+                                "code:B.WIWI-VWL.0108",
+                                "code:B.WIWI-VWL.0109",
+                                "code:B.WIWI-VWL.0110",
+                                "code:B.WIWI-VWL.0115",
+                                "code:B.WIWI-VWL.0116",
+                                "code:B.WIWI-VWL.0117",
+                                "code:B.WIWI-VWL.0118",
+                                "code:B.WIWI-VWL.0119",
+                                "code:B.WIWI-VWL.0125",
+                                "code:B.WIWI-VWL.0126"
+                            ],
+                            "requiredGroups": [
+                                [
+                                    "B.WIWI-VWL.0005"
+                                ],
+                                [
+                                    "B.WIWI-VWL.0007"
+                                ]
+                            ]
+                        }
+                    ],
+                    "OPTION_B_NEU": [
+                        {
+                            "id": "focus-globalisierung",
+                            "name": "Schwerpunkt Globalisierung",
+                            "minCredits": 48,
+                            "maxCredits": 48,
+                            "selectors": [
+                                "code:B.WIWI-VWL.0005",
+                                "code:B.WIWI-VWL.0007",
+                                "code:B.Geg.08",
+                                "code:B.Pol.800",
+                                "code:B.WIWI-QMW.0014",
+                                "code:B.WIWI-SDS.0006",
+                                "code:B.WIWI-SDS.0008",
+                                "code:B.WIWI-VWL.0059",
+                                "code:B.WIWI-VWL.0070",
+                                "code:B.WIWI-VWL.0076",
+                                "code:B.WIWI-VWL.0081",
+                                "code:B.WIWI-VWL.0089",
+                                "code:B.WIWI-VWL.0093",
+                                "code:B.WIWI-VWL.0094",
+                                "code:B.WIWI-VWL.0095",
+                                "code:B.WIWI-VWL.0096",
+                                "code:B.WIWI-VWL.0099",
+                                "code:B.WIWI-VWL.0100",
+                                "code:B.WIWI-VWL.0104",
+                                "code:B.WIWI-VWL.0107",
+                                "code:B.WIWI-VWL.0108",
+                                "code:B.WIWI-VWL.0109",
+                                "code:B.WIWI-VWL.0110",
+                                "code:B.WIWI-VWL.0115",
+                                "code:B.WIWI-VWL.0116",
+                                "code:B.WIWI-VWL.0117",
+                                "code:B.WIWI-VWL.0118",
+                                "code:B.WIWI-VWL.0119",
+                                "code:B.WIWI-VWL.0125",
+                                "code:B.WIWI-VWL.0126"
+                            ],
+                            "requiredGroups": [
+                                [
+                                    "B.WIWI-VWL.0005"
+                                ],
+                                [
+                                    "B.WIWI-VWL.0007"
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                "creditPoolsByVariant": {
+                    "OPTION_A_UEBERGANG": [
+                        {
+                            "id": "sds-focus",
+                            "name": "Gewählter SDS-Schwerpunkt",
+                            "areaIds": [
+                                "focus-globalisierung"
+                            ],
+                            "minCredits": 48,
+                            "maxCredits": 54
+                        }
+                    ],
+                    "OPTION_B_NEU": [
+                        {
+                            "id": "sds-focus",
+                            "name": "Gewählter SDS-Schwerpunkt",
+                            "areaIds": [
+                                "focus-globalisierung"
+                            ],
+                            "minCredits": 48,
+                            "maxCredits": 48
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "nachhaltigkeit",
+                "name": "Nachhaltigkeit",
+                "replacesAreas": [
+                    "Schwerpunkt",
+                    "Sustainable Development Studies / Schwerpunkt"
+                ],
+                "areas": [
+                    {
+                        "id": "focus-nachhaltigkeit",
+                        "name": "Schwerpunkt Nachhaltigkeit",
+                        "minCredits": 48,
+                        "maxCredits": 48,
+                        "selectors": [
+                            "code:B.Agr.0430",
+                            "code:B.WIWI-VWL.0065",
+                            "code:B.Agr.0001",
+                            "code:B.Agr.0006",
+                            "code:B.Agr.0320",
+                            "code:B.Agr.0323",
+                            "code:B.Agr.0389",
+                            "code:B.Agr.0391",
+                            "code:B.Agr.0398",
+                            "code:B.Eth.300B",
+                            "code:B.Eth.300C",
+                            "code:B.Forst.1127",
+                            "code:B.Forst.1213",
+                            "code:B.Geg.08",
+                            "code:B.Geg.34",
+                            "code:B.WIWI-BWL.0072",
+                            "code:B.WIWI-BWL.0093",
+                            "code:B.WIWI-ECON.0004",
+                            "code:B.WIWI-SDS.0006",
+                            "code:B.WIWI-SDS.0009",
+                            "code:B.WIWI-VWL.0007",
+                            "code:B.WIWI-VWL.0086",
+                            "code:B.WIWI-VWL.0087",
+                            "code:B.WIWI-VWL.0091",
+                            "code:B.WIWI-VWL.0110",
+                            "code:B.ÖSM.112"
+                        ],
+                        "requiredGroups": [
+                            [
+                                "B.Agr.0430"
+                            ],
+                            [
+                                "B.WIWI-VWL.0065"
+                            ]
+                        ]
+                    }
+                ],
+                "areasByVariant": {
+                    "OPTION_A_UEBERGANG": [
+                        {
+                            "id": "focus-nachhaltigkeit",
+                            "name": "Schwerpunkt Nachhaltigkeit",
+                            "minCredits": 48,
+                            "maxCredits": 54,
+                            "selectors": [
+                                "code:B.WIWI-VWL.0065",
+                                "code:B.WIWI-SDS.0014",
+                                "code:B.Agr.0001",
+                                "code:B.Agr.0006",
+                                "code:B.Agr.0320",
+                                "code:B.Agr.0323",
+                                "code:B.Agr.0389",
+                                "code:B.Agr.0391",
+                                "code:B.Agr.0398",
+                                "code:B.Agr.0430",
+                                "code:B.Eth.300B",
+                                "code:B.Eth.300C",
+                                "code:B.Forst.1127",
+                                "code:B.Forst.1213",
+                                "code:B.Geg.08",
+                                "code:B.Geg.34",
+                                "code:B.WIWI-BWL.0072",
+                                "code:B.WIWI-BWL.0093",
+                                "code:B.WIWI-ECON.0004",
+                                "code:B.WIWI-SDS.0006",
+                                "code:B.WIWI-SDS.0009",
+                                "code:B.WIWI-VWL.0007",
+                                "code:B.WIWI-VWL.0086",
+                                "code:B.WIWI-VWL.0087",
+                                "code:B.WIWI-VWL.0091",
+                                "code:B.WIWI-VWL.0110",
+                                "code:B.ÖSM.112"
+                            ],
+                            "requiredGroups": [
+                                [
+                                    "B.WIWI-VWL.0065"
+                                ],
+                                [
+                                    "B.WIWI-SDS.0014"
+                                ]
+                            ]
+                        }
+                    ],
+                    "OPTION_B_NEU": [
+                        {
+                            "id": "focus-nachhaltigkeit",
+                            "name": "Schwerpunkt Nachhaltigkeit",
+                            "minCredits": 48,
+                            "maxCredits": 48,
+                            "selectors": [
+                                "code:B.Agr.0430",
+                                "code:B.WIWI-VWL.0065",
+                                "code:B.Agr.0001",
+                                "code:B.Agr.0006",
+                                "code:B.Agr.0320",
+                                "code:B.Agr.0323",
+                                "code:B.Agr.0389",
+                                "code:B.Agr.0391",
+                                "code:B.Agr.0398",
+                                "code:B.Eth.300B",
+                                "code:B.Eth.300C",
+                                "code:B.Forst.1127",
+                                "code:B.Forst.1213",
+                                "code:B.Geg.08",
+                                "code:B.Geg.34",
+                                "code:B.WIWI-BWL.0072",
+                                "code:B.WIWI-BWL.0093",
+                                "code:B.WIWI-ECON.0004",
+                                "code:B.WIWI-SDS.0006",
+                                "code:B.WIWI-SDS.0009",
+                                "code:B.WIWI-VWL.0007",
+                                "code:B.WIWI-VWL.0086",
+                                "code:B.WIWI-VWL.0087",
+                                "code:B.WIWI-VWL.0091",
+                                "code:B.WIWI-VWL.0110",
+                                "code:B.ÖSM.112"
+                            ],
+                            "requiredGroups": [
+                                [
+                                    "B.Agr.0430"
+                                ],
+                                [
+                                    "B.WIWI-VWL.0065"
+                                ]
+                            ]
+                        }
+                    ]
+                },
+                "creditPoolsByVariant": {
+                    "OPTION_A_UEBERGANG": [
+                        {
+                            "id": "sds-focus",
+                            "name": "Gewählter SDS-Schwerpunkt",
+                            "areaIds": [
+                                "focus-nachhaltigkeit"
+                            ],
+                            "minCredits": 48,
+                            "maxCredits": 54
+                        }
+                    ],
+                    "OPTION_B_NEU": [
+                        {
+                            "id": "sds-focus",
+                            "name": "Gewählter SDS-Schwerpunkt",
+                            "areaIds": [
+                                "focus-nachhaltigkeit"
+                            ],
+                            "minCredits": 48,
+                            "maxCredits": 48
+                        }
+                    ]
+                }
+            },
+            {
+                "id": "regionalstudien",
+                "name": "Regionalstudien",
+                "replacesAreas": [
+                    "Schwerpunkt",
+                    "Sustainable Development Studies / Schwerpunkt"
+                ],
+                "areas": [
+                    {
+                        "id": "regional-themes",
+                        "name": "Regionalstudien · thematische Module",
+                        "minCredits": 36,
+                        "maxCredits": 36,
+                        "selectors": [
+                            "code:B.Eth.300B",
+                            "code:B.Eth.300C",
+                            "code:B.Eth.331B",
+                            "code:B.Eth.332B",
+                            "code:B.Eth.333",
+                            "code:B.Eth.341B",
+                            "code:B.Eth.342B",
+                            "code:B.Eth.343",
+                            "code:B.Eth.344B",
+                            "code:B.Eth.345",
+                            "code:B.Geg.08",
+                            "code:B.Geg.34",
+                            "code:B.MIS.110",
+                            "code:B.MIS.111",
+                            "code:B.MIS.115",
+                            "code:B.MIS.116",
+                            "code:B.MIS.117",
+                            "code:B.MIS.118",
+                            "code:B.MIS.119",
+                            "code:B.MIS.128",
+                            "code:B.MIS.130",
+                            "code:B.MIS.131",
+                            "code:B.MIS.135",
+                            "code:B.MIS.140",
+                            "code:B.OAW.MC.005",
+                            "code:B.OAW.MS.009",
+                            "code:B.OAW.MS.05a",
+                            "code:B.OAW.MS.05b",
+                            "code:B.Spa.312",
+                            "code:B.WIWI-SDS.0006",
+                            "code:B.WIWI-VWL.0111",
+                            "code:B.WIWI-VWL.0112",
+                            "code:B.WIWI-VWL.0117",
+                            "code:B.WIWI-VWL.0118"
+                        ]
+                    },
+                    {
+                        "id": "regional-languages",
+                        "name": "Regionalstudien · Sprachmodule",
+                        "minCredits": 12,
+                        "maxCredits": 12,
+                        "selectors": [
+                            "code:B.Antik.54",
+                            "code:B.Eth.371d",
+                            "code:B.Ind.150",
+                            "code:B.Ind.151",
+                            "code:B.Ind.152",
+                            "code:B.Ind.153-1",
+                            "code:B.Ind.153-2",
+                            "code:B.Ind.160",
+                            "code:B.Ind.161",
+                            "code:B.MIS.706",
+                            "code:B.MIS.709",
+                            "code:B.OAW.MC.002",
+                            "code:B.OAW.MC.01",
+                            "prefix:SK.FS.ES",
+                            "prefix:SK.FS.FR",
+                            "prefix:SK.FS.PT",
+                            "code:SK.Rom.312",
+                            "code:SK.Rom.313",
+                            "code:SK.Rom.314",
+                            "code:SK.Rom.315",
+                            "code:SK.Rom.336",
+                            "code:SK.Tur.01"
+                        ]
+                    }
+                ],
+                "areasByVariant": {
+                    "OPTION_A_UEBERGANG": [
+                        {
+                            "id": "regional-themes",
+                            "name": "Regionalstudien · thematische Module",
+                            "minCredits": 36,
+                            "maxCredits": 42,
+                            "selectors": [
+                                "code:B.Eth.300B",
+                                "code:B.Eth.300C",
+                                "code:B.Eth.331B",
+                                "code:B.Eth.332B",
+                                "code:B.Eth.333",
+                                "code:B.Eth.341B",
+                                "code:B.Eth.342B",
+                                "code:B.Eth.343",
+                                "code:B.Eth.344B",
+                                "code:B.Eth.345",
+                                "code:B.Geg.08",
+                                "code:B.Geg.34",
+                                "code:B.MIS.110",
+                                "code:B.MIS.111",
+                                "code:B.MIS.115",
+                                "code:B.MIS.116",
+                                "code:B.MIS.117",
+                                "code:B.MIS.118",
+                                "code:B.MIS.119",
+                                "code:B.MIS.128",
+                                "code:B.MIS.130",
+                                "code:B.MIS.131",
+                                "code:B.MIS.135",
+                                "code:B.MIS.140",
+                                "code:B.OAW.MC.005",
+                                "code:B.OAW.MS.009",
+                                "code:B.OAW.MS.05a",
+                                "code:B.OAW.MS.05b",
+                                "code:B.Spa.312",
+                                "code:B.WIWI-SDS.0006",
+                                "code:B.WIWI-VWL.0111",
+                                "code:B.WIWI-VWL.0112",
+                                "code:B.WIWI-VWL.0117",
+                                "code:B.WIWI-VWL.0118"
+                            ]
+                        },
+                        {
+                            "id": "regional-languages",
+                            "name": "Regionalstudien · Sprachmodule",
+                            "minCredits": 12,
+                            "maxCredits": 18,
+                            "selectors": [
+                                "code:B.Antik.54",
+                                "code:B.Eth.371d",
+                                "code:B.Ind.150",
+                                "code:B.Ind.151",
+                                "code:B.Ind.152",
+                                "code:B.Ind.153-1",
+                                "code:B.Ind.153-2",
+                                "code:B.Ind.160",
+                                "code:B.Ind.161",
+                                "code:B.MIS.706",
+                                "code:B.MIS.709",
+                                "code:B.OAW.MC.002",
+                                "code:B.OAW.MC.01",
+                                "prefix:SK.FS.ES",
+                                "prefix:SK.FS.FR",
+                                "prefix:SK.FS.PT",
+                                "code:SK.Rom.312",
+                                "code:SK.Rom.313",
+                                "code:SK.Rom.314",
+                                "code:SK.Rom.315",
+                                "code:SK.Rom.336",
+                                "code:SK.Tur.01"
+                            ]
+                        }
+                    ],
+                    "OPTION_B_NEU": [
+                        {
+                            "id": "regional-themes",
+                            "name": "Regionalstudien · thematische Module",
+                            "minCredits": 36,
+                            "maxCredits": 36,
+                            "selectors": [
+                                "code:B.Eth.300B",
+                                "code:B.Eth.300C",
+                                "code:B.Eth.331B",
+                                "code:B.Eth.332B",
+                                "code:B.Eth.333",
+                                "code:B.Eth.341B",
+                                "code:B.Eth.342B",
+                                "code:B.Eth.343",
+                                "code:B.Eth.344B",
+                                "code:B.Eth.345",
+                                "code:B.Geg.08",
+                                "code:B.Geg.34",
+                                "code:B.MIS.110",
+                                "code:B.MIS.111",
+                                "code:B.MIS.115",
+                                "code:B.MIS.116",
+                                "code:B.MIS.117",
+                                "code:B.MIS.118",
+                                "code:B.MIS.119",
+                                "code:B.MIS.128",
+                                "code:B.MIS.130",
+                                "code:B.MIS.131",
+                                "code:B.MIS.135",
+                                "code:B.MIS.140",
+                                "code:B.OAW.MC.005",
+                                "code:B.OAW.MS.009",
+                                "code:B.OAW.MS.05a",
+                                "code:B.OAW.MS.05b",
+                                "code:B.Spa.312",
+                                "code:B.WIWI-SDS.0006",
+                                "code:B.WIWI-VWL.0111",
+                                "code:B.WIWI-VWL.0112",
+                                "code:B.WIWI-VWL.0117",
+                                "code:B.WIWI-VWL.0118"
+                            ]
+                        },
+                        {
+                            "id": "regional-languages",
+                            "name": "Regionalstudien · Sprachmodule",
+                            "minCredits": 12,
+                            "maxCredits": 12,
+                            "selectors": [
+                                "code:B.Antik.54",
+                                "code:B.Eth.371d",
+                                "code:B.Ind.150",
+                                "code:B.Ind.151",
+                                "code:B.Ind.152",
+                                "code:B.Ind.153-1",
+                                "code:B.Ind.153-2",
+                                "code:B.Ind.160",
+                                "code:B.Ind.161",
+                                "code:B.MIS.706",
+                                "code:B.MIS.709",
+                                "code:B.OAW.MC.002",
+                                "code:B.OAW.MC.01",
+                                "prefix:SK.FS.ES",
+                                "prefix:SK.FS.FR",
+                                "prefix:SK.FS.PT",
+                                "code:SK.Rom.312",
+                                "code:SK.Rom.313",
+                                "code:SK.Rom.314",
+                                "code:SK.Rom.315",
+                                "code:SK.Rom.336",
+                                "code:SK.Tur.01"
+                            ]
+                        }
+                    ]
+                },
+                "creditPoolsByVariant": {
+                    "OPTION_A_UEBERGANG": [
+                        {
+                            "id": "sds-focus",
+                            "name": "Gewählter SDS-Schwerpunkt",
+                            "areaIds": [
+                                "regional-themes",
+                                "regional-languages"
+                            ],
+                            "minCredits": 48,
+                            "maxCredits": 54
+                        }
+                    ],
+                    "OPTION_B_NEU": [
+                        {
+                            "id": "sds-focus",
+                            "name": "Gewählter SDS-Schwerpunkt",
+                            "areaIds": [
+                                "regional-themes",
+                                "regional-languages"
+                            ],
+                            "minCredits": 48,
+                            "maxCredits": 48
+                        }
+                    ]
+                }
+            }
+        ],
+        "profileRules": {
+            "OPTION_A_UEBERGANG": {
+                "Orientierungsphase": {
+                    "requiredGroups": [
+                        [
+                            "B.Eth.311B"
+                        ],
+                        [
+                            "B.WIWI-OPH.0002",
+                            "B.WIWI-QMW.0015",
+                            "B.WIWI-SDS.0013"
+                        ],
+                        [
+                            "B.WIWI-OPH.0006",
+                            "B.WIWI-QMW.0016"
+                        ],
+                        [
+                            "B.WIWI-OPH.0007",
+                            "B.WIWI-VWL.0113"
+                        ],
+                        [
+                            "B.WIWI-OPH.0008",
+                            "B.WIWI-VWL.0114"
+                        ],
+                        [
+                            "B.WIWI-SDS.0001"
+                        ],
+                        [
+                            "B.WIWI-SDS.0002"
+                        ],
+                        [
+                            "B.WIWI-VWL.0002"
+                        ],
+                        [
+                            "SK.FS.EN-FSD-B2-2"
+                        ],
+                        [
+                            "SK.FS.EN-FSD-C1-1"
+                        ]
+                    ]
+                },
+                "Vertiefungsbereich": {
+                    "requiredGroups": [
+                        [
+                            "B.Eth.312A(SDS)"
+                        ],
+                        [
+                            "B.WIWI-SDS.0003"
+                        ],
+                        [
+                            "B.WIWI-SDS.0004"
+                        ],
+                        [
+                            "B.WIWI-SDS.0012"
+                        ],
+                        [
+                            "B.WIWI-VWL.0001"
+                        ],
+                        [
+                            "B.WIWI-VWL.0041"
+                        ]
+                    ]
+                }
+            },
+            "OPTION_B_NEU": {
+                "Sustainable Development Studies": {
+                    "requiredGroups": [
+                        [
+                            "B.WIWI-SDS.0001"
+                        ],
+                        [
+                            "B.WIWI-SDS.0002"
+                        ],
+                        [
+                            "B.WIWI-SDS.0003"
+                        ],
+                        [
+                            "B.WIWI-SDS.0012"
+                        ],
+                        [
+                            "B.WIWI-SDS.0014"
+                        ],
+                        [
+                            "B.WIWI-VWL.0041"
+                        ]
+                    ]
+                },
+                "Volkswirtschaftslehre": {
+                    "requiredGroups": [
+                        [
+                            "B.WIWI-VWL.0001"
+                        ],
+                        [
+                            "B.WIWI-VWL.0002"
+                        ],
+                        [
+                            "B.WIWI-VWL.0113"
+                        ],
+                        [
+                            "B.WIWI-VWL.0114"
+                        ]
+                    ]
+                },
+                "Ethnologie": {
+                    "requiredGroups": [
+                        [
+                            "B.Eth.311B"
+                        ],
+                        [
+                            "B.Eth.312A(SDS)"
+                        ]
+                    ]
+                },
+                "Methoden": {
+                    "requiredGroups": [
+                        [
+                            "B.WIWI-QMW.0016"
+                        ],
+                        [
+                            "B.WIWI-SDS.0004"
+                        ],
+                        [
+                            "B.WIWI-SDS.0013"
+                        ]
+                    ]
+                },
+                "Englisch": {
+                    "requiredGroups": [
+                        [
+                            "SK.FS.EN-FSD-B2-2"
+                        ],
+                        [
+                            "SK.FS.EN-FSD-C1-1"
+                        ]
+                    ]
+                }
+            }
+        }
+    },
+    "bsc-betriebswirtschaftslehre-goettingen": {
+        "profileRules": {
+            "OPTION_B_NEU": {
+                "Interdisziplinäre Grundlagen": {
+                    "selectors": [
+                        "code:B.WIWI-ECON.0005",
+                        "code:B.WIWI-ECON.0007",
+                        "code:B.WIWI-VWL.0113",
+                        "code:B.WIWI-VWL.0114"
+                    ],
+                    "moduleCountRules": [
+                        {
+                            "codes": [
+                                "B.WIWI-ECON.0007",
+                                "B.WIWI-VWL.0113",
+                                "B.WIWI-VWL.0114"
+                            ],
+                            "minCount": 2,
+                            "maxCount": 2
+                        }
+                    ]
+                },
+                "Betriebswirtschaftliche Spezialisierung": {
+                    "requiredGroups": [
+                        [
+                            "B.WIWI-ECON.0003"
+                        ],
+                        [
+                            "B.WIWI-BWL.0027",
+                            "B.WIWI-BWL.0028",
+                            "B.WIWI-BWL.0032",
+                            "B.WIWI-BWL.0055",
+                            "B.WIWI-BWL.0062",
+                            "B.WIWI-BWL.0071",
+                            "B.WIWI-BWL.0074",
+                            "B.WIWI-BWL.0077",
+                            "B.WIWI-BWL.0082",
+                            "B.WIWI-BWL.0085",
+                            "B.WIWI-BWL.0104",
+                            "B.WIWI-BWL.0107",
+                            "B.WIWI-BWL.0114",
+                            "B.WIWI-BWL.0115",
+                            "B.WIWI-BWL.0116",
+                            "B.WIWI-BWL.0117",
+                            "B.WIWI-BWL.0118",
+                            "B.WIWI-WIN.0027"
+                        ]
+                    ],
+                    "selectors": [
+                        "prefix:B.WIWI-BWL.",
+                        "code:B.WIWI-WIN.0027",
+                        "code:B.WIWI-WIN.0028",
+                        "code:B.WIWI-WIN.0033",
+                        "code:B.WIWI-WIN.0040",
+                        "code:B.WIWI-ECON.0009",
+                        "code:B.WIWI-ECON.0003"
+                    ]
+                },
+                "Quantitative Grundlagen": {
+                    "selectors": [
+                        "code:B.WIWI-QMW.0015",
+                        "code:B.WIWI-QMW.0016",
+                        "code:B.WIWI-BWL.0021",
+                        "code:B.WIWI-BWL.0069",
+                        "code:B.WIWI-BWL.0113",
+                        "code:B.WIWI-VWL.0007",
+                        "code:B.WIWI-QMW.0001",
+                        "code:B.WIWI-QMW.0004",
+                        "code:B.WIWI-QMW.0008",
+                        "code:B.WIWI-QMW.0009",
+                        "code:B.WIWI-QMW.0010",
+                        "code:B.WIWI-QMW.0012",
+                        "code:B.WIWI-QMW.0013",
+                        "code:B.WIWI-QMW.0014",
+                        "code:B.WIWI-QMW.0017",
+                        "code:B.WIWI-QMW.0018",
+                        "code:B.WIWI-QMW.0019",
+                        "code:B.WIWI-QMW.0020",
+                        "code:B.WIWI-QMW.0021",
+                        "code:B.WIWI-QMW.0022"
+                    ],
+                    "moduleCountRules": [
+                        {
+                            "codes": [
+                                "B.WIWI-BWL.0021",
+                                "B.WIWI-BWL.0069",
+                                "B.WIWI-BWL.0113",
+                                "B.WIWI-VWL.0007",
+                                "B.WIWI-QMW.0001",
+                                "B.WIWI-QMW.0004",
+                                "B.WIWI-QMW.0008",
+                                "B.WIWI-QMW.0009",
+                                "B.WIWI-QMW.0010",
+                                "B.WIWI-QMW.0012",
+                                "B.WIWI-QMW.0013",
+                                "B.WIWI-QMW.0014",
+                                "B.WIWI-QMW.0017",
+                                "B.WIWI-QMW.0018",
+                                "B.WIWI-QMW.0019",
+                                "B.WIWI-QMW.0020",
+                                "B.WIWI-QMW.0021",
+                                "B.WIWI-QMW.0022"
+                            ],
+                            "minCount": 1,
+                            "maxCount": 1
+                        }
+                    ]
+                },
+                "Betriebswirtschaftliche Praxis": {
+                    "selectors": [
+                        "prefix:B.WIWI-BWL.",
+                        "code:B.WIWI-WIN.0027",
+                        "code:B.WIWI-WIN.0028",
+                        "code:B.WIWI-WIN.0033",
+                        "code:B.WIWI-WIN.0040",
+                        "code:B.WIWI-ECON.0009",
+                        "code:B.WIWI-ECON.0002",
+                        "code:B.WIWI-ECON.0006",
+                        "code:B.WIWI-WB.1000"
+                    ]
+                },
+                "Wahlbereich": {
+                    "selectors": [
+                        "prefix:B.WIWI-BWL.",
+                        "prefix:B.WIWI-VWL.",
+                        "prefix:B.WIWI-QMW.",
+                        "prefix:B.WIWI-WIN.",
+                        "prefix:B.WIWI-WIP.",
+                        "prefix:B.WIWI-WB.",
+                        "code:B.WIWI-ECON.0009",
+                        "code:B.WSG.0001",
+                        "code:B.WSG.0002",
+                        "code:B.WSG.0003",
+                        "code:B.WSG.0004",
+                        "code:B.WSG.0008",
+                        "code:B.Inf.1101",
+                        "code:B.Inf.1102",
+                        "code:B.Inf.1131",
+                        "code:B.Inf.1237",
+                        "code:B.Mat.0721",
+                        "code:B.Inf.1352",
+                        "code:B.Psy.005S",
+                        "code:B.GeFo.100",
+                        "code:B.IMMS.10",
+                        "code:B.MZS.02",
+                        "code:B.Pol.10",
+                        "code:B.Pol.101",
+                        "code:B.Pol.102",
+                        "code:B.Pol.800",
+                        "code:B.Soz.01",
+                        "code:B.Soz.02",
+                        "code:B.Soz.03",
+                        "code:B.Soz.05",
+                        "code:B.Agr.0305",
+                        "code:B.Geg.08",
+                        "code:B.Geg.34",
+                        "code:S.RW.1124",
+                        "code:S.RW.1125",
+                        "code:S.RW.1126",
+                        "code:S.RW.1130",
+                        "code:S.RW.1131a",
+                        "code:S.RW.1131b",
+                        "code:S.RW.1132",
+                        "code:S.RW.1133",
+                        "code:S.RW.1134",
+                        "code:S.RW.1136",
+                        "code:S.RW.1137",
+                        "code:S.RW.1148",
+                        "code:S.RW.1149",
+                        "code:S.RW.1150",
+                        "code:S.RW.1227",
+                        "code:S.RW.1229",
+                        "code:S.RW.1230",
+                        "code:S.RW.1324",
+                        "code:SK.CBL.001",
+                        "code:SK.DigKo.01",
+                        "prefix:SK.",
+                        "prefix:SQ."
+                    ]
+                }
+            },
+            "OPTION_A_UEBERGANG": {
+                "Betriebswirtschaftliche Vertiefung": {
+                    "selectors": [
+                        "code-title:B.WIWI-BWL.0001|Unternehmenssteuern I",
+                        "code:B.WIWI-BWL.0002",
+                        "code:B.WIWI-BWL.0003",
+                        "code:B.WIWI-BWL.0004",
+                        "code:B.WIWI-BWL.0005"
+                    ]
+                },
+                "Betriebswirtschaftliche Spezialisierung": {
+                    "minCredits": 30,
+                    "requiredGroups": [
+                        [
+                            "B.WIWI-BWL.0027",
+                            "B.WIWI-BWL.0028",
+                            "B.WIWI-BWL.0032",
+                            "B.WIWI-BWL.0055",
+                            "B.WIWI-BWL.0062",
+                            "B.WIWI-BWL.0071",
+                            "B.WIWI-BWL.0074",
+                            "B.WIWI-BWL.0077",
+                            "B.WIWI-BWL.0082",
+                            "B.WIWI-BWL.0085",
+                            "B.WIWI-BWL.0104",
+                            "B.WIWI-BWL.0107",
+                            "B.WIWI-BWL.0114",
+                            "B.WIWI-BWL.0115",
+                            "B.WIWI-BWL.0116",
+                            "B.WIWI-BWL.0117",
+                            "B.WIWI-BWL.0118",
+                            "B.WIWI-WIN.0027"
+                        ]
+                    ],
+                    "selectors": [
+                        "prefix:B.WIWI-BWL.",
+                        "code:B.WIWI-WIN.0027",
+                        "code:B.WIWI-WIN.0028",
+                        "code:B.WIWI-WIN.0033",
+                        "code:B.WIWI-WIN.0040"
+                    ]
+                },
+                "Volkswirtschaftliche Vertiefung": {
+                    "selectors": [
+                        "prefix:B.WIWI-VWL."
+                    ]
+                },
+                "Wahlbereich": {
+                    "selectors": [
+                        "prefix:B.WIWI-BWL.",
+                        "prefix:B.WIWI-VWL.",
+                        "prefix:B.WIWI-QMW.",
+                        "prefix:B.WIWI-WIN.",
+                        "prefix:B.WIWI-WIP.",
+                        "prefix:B.WIWI-WB.",
+                        "code:B.WSG.0001",
+                        "code:B.WSG.0002",
+                        "code:B.WSG.0003",
+                        "code:B.WSG.0004",
+                        "code:B.WSG.0008",
+                        "code:B.Inf.1101",
+                        "code:B.Inf.1102",
+                        "code:B.Inf.1131",
+                        "code:B.Inf.1237",
+                        "code:B.Mat.0721",
+                        "code:B.Inf.1352",
+                        "code:B.Psy.005S",
+                        "code:B.GeFo.100",
+                        "code:B.IMMS.10",
+                        "code:B.MZS.02",
+                        "code:B.Pol.10",
+                        "code:B.Pol.101",
+                        "code:B.Pol.102",
+                        "code:B.Pol.800",
+                        "code:B.Soz.01",
+                        "code:B.Soz.02",
+                        "code:B.Soz.03",
+                        "code:B.Agr.0305",
+                        "code:B.Geg.08",
+                        "code:B.Geg.34",
+                        "code:S.RW.1124",
+                        "code:S.RW.1125",
+                        "code:S.RW.1126",
+                        "code:S.RW.1130",
+                        "code:S.RW.1131a",
+                        "code:S.RW.1131b",
+                        "code:S.RW.1132",
+                        "code:S.RW.1133",
+                        "code:S.RW.1134",
+                        "code:S.RW.1136",
+                        "code:S.RW.1137",
+                        "code:S.RW.1148",
+                        "code:S.RW.1149",
+                        "code:S.RW.1150",
+                        "code:S.RW.1227",
+                        "code:S.RW.1229",
+                        "code:S.RW.1230",
+                        "code:S.RW.1324",
+                        "code:SK.CBL.001",
+                        "code:SK.DigKo.01",
+                        "prefix:SK.",
+                        "prefix:SQ."
+                    ]
+                }
+            }
+        }
+    },
+    "goe-2fba-vwl": {
+        "areas": [
+            {
+                "id": "core",
+                "name": "Pflichtmodule",
+                "minCredits": 24,
+                "maxCredits": 24,
+                "selectors": [
+                    "code:B.WIWI-OPH.0007",
+                    "code:B.WIWI-OPH.0008",
+                    "code:B.WIWI-VWL.0001",
+                    "code:B.WIWI-VWL.0002"
+                ],
+                "requiredGroups": [
+                    [
+                        "B.WIWI-OPH.0007"
+                    ],
+                    [
+                        "B.WIWI-OPH.0008"
+                    ],
+                    [
+                        "B.WIWI-VWL.0001"
+                    ],
+                    [
+                        "B.WIWI-VWL.0002"
+                    ]
+                ]
+            }
+        ],
+        "programProfiles": null,
+        "focuses": [
+            {
+                "id": "angewandte-oekonomik",
+                "name": "Angewandte Ökonomik",
+                "areas": [
+                    {
+                        "id": "quant",
+                        "name": "Quantitative Grundlage (genau ein Modul)",
+                        "minCredits": 6,
+                        "maxCredits": 8,
+                        "selectors": [
+                            "code:B.WIWI-OPH.0002",
+                            "code:B.WIWI-OPH.0006",
+                            "code:B.WIWI-VWL.0007"
+                        ],
+                        "moduleCountRules": [
+                            {
+                                "codes": [
+                                    "B.WIWI-OPH.0002",
+                                    "B.WIWI-OPH.0006",
+                                    "B.WIWI-VWL.0007"
+                                ],
+                                "minCount": 1,
+                                "maxCount": 1
+                            }
+                        ]
+                    },
+                    {
+                        "id": "specialist",
+                        "name": "Fachspezifische Module",
+                        "minCredits": 0,
+                        "maxCredits": 30,
+                        "selectors": [
+                            "code:B.WIWI-OPH.0010",
+                            "prefix:B.WIWI-VWL.",
+                            "prefix:B.WIWI-QMW."
+                        ]
+                    },
+                    {
+                        "id": "seminars",
+                        "name": "Seminare",
+                        "minCredits": 6,
+                        "maxCredits": 36,
+                        "selectors": [
+                            "code:B.OAW.MS.002b",
+                            "code:B.OAW.MS.015",
+                            "code:B.OAW.MS.15a",
+                            "code:B.WIWI-QMW.0009",
+                            "code:B.WIWI-QMW.0014",
+                            "code:B.WIWI-VWL.0085",
+                            "code:B.WIWI-VWL.0092",
+                            "code:B.WIWI-VWL.0093",
+                            "code:B.WIWI-VWL.0094",
+                            "code:B.WIWI-VWL.0095",
+                            "code:B.WIWI-VWL.0096",
+                            "code:B.WIWI-VWL.0097",
+                            "code:B.WIWI-VWL.0098",
+                            "code:B.WIWI-VWL.0099",
+                            "code:B.WIWI-VWL.0100",
+                            "code:B.WIWI-VWL.0101",
+                            "code:B.WIWI-VWL.0102",
+                            "code:B.WIWI-VWL.0103",
+                            "code:B.WIWI-VWL.0104",
+                            "code:B.WIWI-VWL.0105",
+                            "code:B.WIWI-VWL.0106",
+                            "code:B.WIWI-VWL.0107",
+                            "code:B.WIWI-VWL.0108",
+                            "code:B.WIWI-VWL.0109",
+                            "code:B.WIWI-VWL.0110",
+                            "code:B.WIWI-VWL.0111",
+                            "code:B.WIWI-VWL.0112",
+                            "code:B.WIWI-VWL.0115"
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "angewandte-statistik",
+                "name": "Angewandte Statistik",
+                "incompatibleSubjects": [
+                    "goe-2fba-angewandte-statistik"
+                ],
+                "areas": [
+                    {
+                        "id": "statistics",
+                        "name": "Statistische Module",
+                        "minCredits": 24,
+                        "maxCredits": 32,
+                        "selectors": [
+                            "code:B.WIWI-OPH.0006",
+                            "code:B.WIWI-QMW.0001",
+                            "code:B.WIWI-QMW.0008",
+                            "code:B.WIWI-QMW.0009",
+                            "code:B.WIWI-QMW.0012",
+                            "code:B.WIWI-VWL.0007"
+                        ]
+                    },
+                    {
+                        "id": "quant-specialist",
+                        "name": "Quantitative Fachmodule",
+                        "minCredits": 0,
+                        "maxCredits": 12,
+                        "selectors": [
+                            "code:B.WIWI-QMW.0001",
+                            "code:B.WIWI-QMW.0008",
+                            "code:B.WIWI-QMW.0010",
+                            "code:B.WIWI-QMW.0012",
+                            "code:B.WIWI-VWL.0004",
+                            "code:B.WIWI-VWL.0006",
+                            "code:B.WIWI-VWL.0007",
+                            "code:B.WIWI-VWL.0009",
+                            "code:B.WIWI-VWL.0028",
+                            "code:B.WIWI-VWL.0069"
+                        ]
+                    },
+                    {
+                        "id": "seminars",
+                        "name": "Quantitative Seminare",
+                        "minCredits": 6,
+                        "maxCredits": 18,
+                        "selectors": [
+                            "code:B.WIWI-QMW.0009",
+                            "code:B.WIWI-QMW.0014",
+                            "code:B.WIWI-VWL.0094",
+                            "code:B.WIWI-VWL.0095",
+                            "code:B.WIWI-VWL.0097",
+                            "code:B.WIWI-VWL.0098",
+                            "code:B.WIWI-VWL.0107",
+                            "code:B.WIWI-VWL.0109",
+                            "code:B.WIWI-VWL.0110",
+                            "code:B.WIWI-VWL.0115"
+                        ]
+                    }
+                ]
+            },
+            {
+                "id": "allgemeine-vwl",
+                "name": "Allgemeine Volkswirtschaftslehre",
+                "areas": [
+                    {
+                        "id": "specialist",
+                        "name": "Fachspezifische Module",
+                        "minCredits": 0,
+                        "maxCredits": 36,
+                        "selectors": [
+                            "code:B.WIWI-OPH.0002",
+                            "code:B.WIWI-OPH.0006",
+                            "code:B.WIWI-OPH.0010",
+                            "prefix:B.WIWI-VWL.",
+                            "prefix:B.WIWI-QMW."
+                        ]
+                    },
+                    {
+                        "id": "seminars",
+                        "name": "Seminare",
+                        "minCredits": 6,
+                        "maxCredits": 42,
+                        "selectors": [
+                            "code:B.OAW.MS.002b",
+                            "code:B.OAW.MS.015",
+                            "code:B.OAW.MS.15a",
+                            "code:B.WIWI-QMW.0009",
+                            "code:B.WIWI-QMW.0014",
+                            "code:B.WIWI-VWL.0085",
+                            "code:B.WIWI-VWL.0092",
+                            "code:B.WIWI-VWL.0093",
+                            "code:B.WIWI-VWL.0094",
+                            "code:B.WIWI-VWL.0095",
+                            "code:B.WIWI-VWL.0096",
+                            "code:B.WIWI-VWL.0097",
+                            "code:B.WIWI-VWL.0098",
+                            "code:B.WIWI-VWL.0099",
+                            "code:B.WIWI-VWL.0100",
+                            "code:B.WIWI-VWL.0101",
+                            "code:B.WIWI-VWL.0102",
+                            "code:B.WIWI-VWL.0103",
+                            "code:B.WIWI-VWL.0104",
+                            "code:B.WIWI-VWL.0105",
+                            "code:B.WIWI-VWL.0106",
+                            "code:B.WIWI-VWL.0107",
+                            "code:B.WIWI-VWL.0108",
+                            "code:B.WIWI-VWL.0109",
+                            "code:B.WIWI-VWL.0110",
+                            "code:B.WIWI-VWL.0111",
+                            "code:B.WIWI-VWL.0112",
+                            "code:B.WIWI-VWL.0115"
+                        ]
+                    }
+                ]
+            }
+        ],
+        "regulationNotes": [
+            "Verwendet wird die amtlich veröffentlichte Fachordnung AM I 35/2025 mit Modulverzeichnis AM II 16/2025. Die auf der Fachseite angekündigten Änderungen für WiSe 2026/27 sind kein Ersatz für eine amtlich veröffentlichte Fassung. Es erfolgt keine anteilige Modulberücksichtigung im Kerncurriculum."
+        ]
+    },
+    "goe-2fba-modernes-china": {
+        "plainChinaChoiceCodes": [
+            "B.OAW.MS.02",
+            "B.OAW.MS.02a",
+            "B.OAW.MS.02b",
+            "B.OAW.MS.02c",
+            "B.OAW.MS.009",
+            "B.OAW.MS.010",
+            "B.OAW.MS.014",
+            "B.OAW.MS.015",
+            "B.OAW.MS.016",
+            "B.OAW.MS.023",
+            "B.OAW.MS.024",
+            "B.OAW.MS.025",
+            "S.RW.3502"
+        ]
+    },
+    "bsc-wirtschaftsinformatik-goettingen": {
+        "profileRules": {
+            "OPTION_A_UEBERGANG": {
+                "Vertiefung Wirtschaftsinformatik": {
+                    "coverageRules": [
+                        {
+                            "groups": [
+                                {
+                                    "name": "Integrierte Informationsverarbeitung",
+                                    "codes": [
+                                        "B.WIWI-BWL.0029",
+                                        "B.WIWI-WIN.0004",
+                                        "B.WIWI-WIN.0010",
+                                        "B.WIWI-WIN.0012",
+                                        "B.WIWI-WIN.0015",
+                                        "B.WIWI-WIN.0018",
+                                        "B.WIWI-WIN.0036",
+                                        "B.WIWI-WIN.0037",
+                                        "B.WIWI-WIN.0038",
+                                        "B.WIWI-WIN.0040"
+                                    ]
+                                },
+                                {
+                                    "name": "Daten, Informationen, Wissen",
+                                    "codes": [
+                                        "B.Inf.1206",
+                                        "B.WIWI-WIN.0017",
+                                        "B.WIWI-WIN.0022",
+                                        "B.WIWI-WIN.0035",
+                                        "B.WIWI-WIN.0037",
+                                        "B.WIWI-WIN.0038",
+                                        "B.WIWI-WIN.0040"
+                                    ]
+                                },
+                                {
+                                    "name": "Informations- und Kommunikationstechnologie",
+                                    "codes": [
+                                        "B.Inf.1204",
+                                        "B.WIWI-WIN.0016",
+                                        "B.WIWI-WIN.0032",
+                                        "B.WIWI-WIN.0033",
+                                        "B.WIWI-WIN.0035",
+                                        "B.WIWI-WIN.0036",
+                                        "B.WIWI-WIN.0038"
+                                    ]
+                                },
+                                {
+                                    "name": "Standardsoftware, Referenzmodelle, Systementwicklung",
+                                    "codes": [
+                                        "B.WIWI-BWL.0029",
+                                        "B.WIWI-WIN.0005",
+                                        "B.WIWI-WIN.0007",
+                                        "B.WIWI-WIN.0015",
+                                        "B.WIWI-WIN.0021",
+                                        "B.WIWI-WIN.0023",
+                                        "B.WIWI-WIN.0028",
+                                        "B.WIWI-WIN.0036",
+                                        "B.WIWI-WIN.0037",
+                                        "B.WIWI-WIN.0040"
+                                    ]
+                                }
+                            ],
+                            "minGroups": 3,
+                            "minCredits": 18
+                        }
+                    ],
+                    "selectors": [
+                        "code:B.WIWI-WIN.0001",
+                        "code:B.WIWI-WIN.0002",
+                        "code:B.WIWI-WIN.0027",
+                        "code:B.WIWI-BWL.0029",
+                        "code:B.WIWI-WIN.0004",
+                        "code:B.WIWI-WIN.0010",
+                        "code:B.WIWI-WIN.0012",
+                        "code:B.WIWI-WIN.0015",
+                        "code:B.WIWI-WIN.0018",
+                        "code:B.WIWI-WIN.0036",
+                        "code:B.WIWI-WIN.0037",
+                        "code:B.WIWI-WIN.0038",
+                        "code:B.WIWI-WIN.0040",
+                        "code:B.Inf.1206",
+                        "code:B.WIWI-WIN.0017",
+                        "code:B.WIWI-WIN.0022",
+                        "code:B.WIWI-WIN.0035",
+                        "code:B.Inf.1204",
+                        "code:B.WIWI-WIN.0016",
+                        "code:B.WIWI-WIN.0032",
+                        "code:B.WIWI-WIN.0033",
+                        "code:B.WIWI-WIN.0005",
+                        "code:B.WIWI-WIN.0007",
+                        "code:B.WIWI-WIN.0021",
+                        "code:B.WIWI-WIN.0023",
+                        "code:B.WIWI-WIN.0028"
+                    ]
+                },
+                "Vertiefung Informatik": {
+                    "requiredGroups": [
+                        [
+                            "B.Inf.1102"
+                        ],
+                        [
+                            "B.Inf.1802",
+                            "B.WIWI-WIN.0003"
+                        ],
+                        [
+                            "B.WIWI-WIN.0005",
+                            "B.WIWI-WIN.0023"
+                        ]
+                    ],
+                    "moduleCountRules": [
+                        {
+                            "codes": [
+                                "B.WIWI-WIN.0005",
+                                "B.WIWI-WIN.0023"
+                            ],
+                            "minCount": 1,
+                            "maxCount": 1
+                        },
+                        {
+                            "codes": [
+                                "B.Inf.1802",
+                                "B.WIWI-WIN.0003"
+                            ],
+                            "minCount": 1,
+                            "maxCount": 1
+                        }
+                    ],
+                    "coverageRules": [
+                        {
+                            "groups": [
+                                {
+                                    "name": "Praktische Informatik",
+                                    "codes": [
+                                        "B.Inf.1131",
+                                        "B.Inf.1204",
+                                        "B.Inf.1206",
+                                        "B.Inf.1236",
+                                        "B.Inf.1237",
+                                        "B.Inf.1706",
+                                        "B.Inf.1801",
+                                        "B.Inf.1802",
+                                        "B.WIWI-WIN.0003",
+                                        "B.WIWI-WIN.0005",
+                                        "B.WIWI-WIN.0012",
+                                        "B.WIWI-WIN.0016",
+                                        "B.WIWI-WIN.0023",
+                                        "M.WIWI-WIN.0036"
+                                    ]
+                                },
+                                {
+                                    "name": "Theoretische Informatik",
+                                    "codes": [
+                                        "B.Inf.1103",
+                                        "B.Inf.1201",
+                                        "B.Inf.1202",
+                                        "B.Inf.1701"
+                                    ]
+                                },
+                                {
+                                    "name": "Technische Informatik",
+                                    "codes": [
+                                        "B.Inf.1204",
+                                        "B.Inf.1207",
+                                        "B.Inf.1209",
+                                        "B.Inf.1218",
+                                        "B.Inf.1705",
+                                        "B.WIWI-WIN.0036",
+                                        "M.Inf.1120"
+                                    ]
+                                }
+                            ],
+                            "minGroups": 2,
+                            "minCredits": 10
+                        }
+                    ],
+                    "selectors": [
+                        "code:B.Inf.1102",
+                        "code:B.Inf.1802",
+                        "code:B.WIWI-WIN.0003",
+                        "code:B.WIWI-WIN.0005",
+                        "code:B.WIWI-WIN.0023",
+                        "code:B.Inf.1131",
+                        "code:B.Inf.1204",
+                        "code:B.Inf.1206",
+                        "code:B.Inf.1236",
+                        "code:B.Inf.1237",
+                        "code:B.Inf.1706",
+                        "code:B.Inf.1801",
+                        "code:B.WIWI-WIN.0012",
+                        "code:B.WIWI-WIN.0016",
+                        "code:M.WIWI-WIN.0036",
+                        "code:B.Inf.1103",
+                        "code:B.Inf.1201",
+                        "code:B.Inf.1202",
+                        "code:B.Inf.1701",
+                        "code:B.Inf.1207",
+                        "code:B.Inf.1209",
+                        "code:B.Inf.1218",
+                        "code:B.Inf.1705",
+                        "code:B.WIWI-WIN.0036",
+                        "code:M.Inf.1120"
+                    ]
+                },
+                "Betriebswirtschaftslehre": {
+                    "selectors": [
+                        "code:B.WIWI-BWL.0001",
+                        "code:B.WIWI-BWL.0002",
+                        "code:B.WIWI-BWL.0003",
+                        "code:B.WIWI-BWL.0004",
+                        "code:B.WIWI-BWL.0005",
+                        "code:B.WIWI-BWL.0093",
+                        "code:B.WIWI-BWL.0110"
+                    ],
+                    "moduleCountRules": [
+                        {
+                            "codes": [
+                                "B.WIWI-BWL.0001",
+                                "B.WIWI-BWL.0002",
+                                "B.WIWI-BWL.0003",
+                                "B.WIWI-BWL.0004",
+                                "B.WIWI-BWL.0005",
+                                "B.WIWI-BWL.0093",
+                                "B.WIWI-BWL.0110"
+                            ],
+                            "minCount": 3,
+                            "maxCount": 3
+                        }
+                    ]
+                },
+                "Freier Wahlbereich": {
+                    "selectors": [
+                        "prefix:B.WIWI-WIN.",
+                        "prefix:B.WIWI-BWL.",
+                        "prefix:B.WIWI-QMW.",
+                        "prefix:B.WIWI-WB.",
+                        "code:B.WIWI-VWL.0001",
+                        "code:B.WIWI-VWL.0002",
+                        "code:B.WIWI-VWL.0003",
+                        "code:B.WIWI-VWL.0004",
+                        "code:B.WIWI-VWL.0005",
+                        "code:B.WIWI-VWL.0006",
+                        "code:B.WIWI-VWL.0007",
+                        "code:B.WIWI-VWL.0008",
+                        "code:B.WIWI-VWL.0009",
+                        "code:B.WIWI-VWL.0010",
+                        "code:B.WIWI-VWL.0011",
+                        "code:B.WIWI-VWL.0028",
+                        "code:B.WIWI-VWL.0063",
+                        "code:B.WIWI-VWL.0065",
+                        "code:B.WIWI-VWL.0069",
+                        "code:B.WIWI-VWL.0070",
+                        "code:B.WIWI-VWL.0115",
+                        "code:B.Inf.1131",
+                        "code:B.Inf.1240",
+                        "code:B.Inf.1803",
+                        "code:B.Inf.1804",
+                        "code:B.WIWI-ECON.0005",
+                        "code:S.RW.1124",
+                        "code:S.RW.1125",
+                        "code:S.RW.1126",
+                        "code:S.RW.1130",
+                        "code:S.RW.1131a",
+                        "code:S.RW.1131b",
+                        "code:S.RW.1132",
+                        "code:S.RW.1133",
+                        "code:S.RW.1134",
+                        "code:S.RW.1136",
+                        "code:S.RW.1150",
+                        "code:SK.CBL.001",
+                        "code:SK.IKG-ISZ.38",
+                        "code:B.Inf.1102",
+                        "code:B.Inf.1802",
+                        "code:B.WIWI-WIN.0003",
+                        "code:B.WIWI-WIN.0005",
+                        "code:B.WIWI-WIN.0023",
+                        "code:B.Inf.1204",
+                        "code:B.Inf.1206",
+                        "code:B.Inf.1236",
+                        "code:B.Inf.1237",
+                        "code:B.Inf.1706",
+                        "code:B.Inf.1801",
+                        "code:B.WIWI-WIN.0012",
+                        "code:B.WIWI-WIN.0016",
+                        "code:M.WIWI-WIN.0036",
+                        "code:B.Inf.1103",
+                        "code:B.Inf.1201",
+                        "code:B.Inf.1202",
+                        "code:B.Inf.1701",
+                        "code:B.Inf.1207",
+                        "code:B.Inf.1209",
+                        "code:B.Inf.1218",
+                        "code:B.Inf.1705",
+                        "code:B.WIWI-WIN.0036",
+                        "code:M.Inf.1120",
+                        "prefix:SK.",
+                        "prefix:SQ."
+                    ]
+                }
+            },
+            "OPTION_B_NEU": {
+                "Interdisziplinäre Grundlagen": {
+                    "selectors": [
+                        "code:B.WIWI-ECON.0005",
+                        "code:B.WIWI-ECON.0007",
+                        "code:B.WIWI-VWL.0113"
+                    ],
+                    "moduleCountRules": [
+                        {
+                            "codes": [
+                                "B.WIWI-ECON.0007",
+                                "B.WIWI-VWL.0113"
+                            ],
+                            "minCount": 1,
+                            "maxCount": 1
+                        }
+                    ]
+                },
+                "Praktische Anwendung": {
+                    "selectors": [
+                        "code:B.WIWI-ECON.0006",
+                        "code:B.Inf.1802",
+                        "code:B.WIWI-WIN.0003",
+                        "code:B.WIWI-WB.1000",
+                        "code:B.WIWI-ECON.0009",
+                        "prefix:B.WIWI-WIN."
+                    ]
+                },
+                "Spezialisierung Wirtschaftsinformatik": {
+                    "selectors": [
+                        "prefix:B.WIWI-WIN."
+                    ]
+                },
+                "Spezialisierung Informatik": {
+                    "selectors": [
+                        "code:B.Inf.1103",
+                        "code:B.Inf.1131",
+                        "code:B.Inf.1201",
+                        "code:B.Inf.1202",
+                        "code:B.Inf.1203",
+                        "code:B.Inf.1204",
+                        "code:B.Inf.1206",
+                        "code:B.Inf.1207",
+                        "code:B.Inf.1209",
+                        "code:B.Inf.1210",
+                        "code:B.Inf.1211",
+                        "code:B.Inf.1212",
+                        "code:B.Inf.1236",
+                        "code:B.Inf.1237",
+                        "code:B.Inf.1240",
+                        "code:B.Inf.1248",
+                        "code:B.Inf.1602",
+                        "code:B.Inf.1701",
+                        "code:B.Inf.1704",
+                        "code:B.Inf.1705",
+                        "code:B.Inf.1706",
+                        "code:B.Inf.1707",
+                        "code:B.Inf.1709",
+                        "code:B.Inf.1710",
+                        "code:B.Inf.1711",
+                        "code:B.Inf.1712",
+                        "code:B.Inf.1713",
+                        "code:B.Inf.1714",
+                        "code:B.Inf.1801",
+                        "code:B.Inf.1802",
+                        "code:B.Inf.1803",
+                        "code:B.Inf.1804",
+                        "code:B.Inf.1805",
+                        "code:B.Inf.1842",
+                        "code:SK.Inf.1801",
+                        "code:SK.Inf.1821"
+                    ]
+                },
+                "Spezialisierung Betriebswirtschaftslehre": {
+                    "selectors": [
+                        "prefix:B.WIWI-BWL.",
+                        "code:B.WIWI-ECON.0009"
+                    ]
+                },
+                "Wahlbereich": {
+                    "selectors": [
+                        "prefix:B.WIWI-BWL.",
+                        "prefix:B.WIWI-VWL.",
+                        "prefix:B.WIWI-QMW.",
+                        "prefix:B.WIWI-WIN.",
+                        "prefix:B.WIWI-WIP.",
+                        "prefix:B.WIWI-WB.",
+                        "code:B.WIWI-ECON.0009",
+                        "code:B.Inf.1103",
+                        "code:B.Inf.1131",
+                        "code:B.Inf.1201",
+                        "code:B.Inf.1202",
+                        "code:B.Inf.1203",
+                        "code:B.Inf.1204",
+                        "code:B.Inf.1206",
+                        "code:B.Inf.1207",
+                        "code:B.Inf.1209",
+                        "code:B.Inf.1210",
+                        "code:B.Inf.1211",
+                        "code:B.Inf.1212",
+                        "code:B.Inf.1236",
+                        "code:B.Inf.1237",
+                        "code:B.Inf.1240",
+                        "code:B.Inf.1248",
+                        "code:B.Inf.1602",
+                        "code:B.Inf.1701",
+                        "code:B.Inf.1704",
+                        "code:B.Inf.1705",
+                        "code:B.Inf.1706",
+                        "code:B.Inf.1707",
+                        "code:B.Inf.1709",
+                        "code:B.Inf.1710",
+                        "code:B.Inf.1711",
+                        "code:B.Inf.1712",
+                        "code:B.Inf.1713",
+                        "code:B.Inf.1714",
+                        "code:B.Inf.1801",
+                        "code:B.Inf.1802",
+                        "code:B.Inf.1803",
+                        "code:B.Inf.1804",
+                        "code:B.Inf.1805",
+                        "code:B.Inf.1842",
+                        "code:SK.Inf.1801",
+                        "code:SK.Inf.1821",
+                        "code:S.RW.1124",
+                        "code:S.RW.1130",
+                        "code:S.RW.1131a",
+                        "code:S.RW.1131b",
+                        "code:S.RW.1132",
+                        "code:S.RW.1136",
+                        "code:S.RW.1137",
+                        "code:S.RW.1150",
+                        "code:S.RW.1172",
+                        "code:S.RW.1231",
+                        "code:SK.CBL.001",
+                        "code:SK.IKG-ISZ.38",
+                        "prefix:SK.",
+                        "prefix:SQ."
+                    ]
+                }
+            }
+        }
+    }
+}

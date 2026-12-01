@@ -1,0 +1,259 @@
+.semester-board {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  container-type: inline-size;
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.semester-board-jump {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  min-width: 0;
+  padding: .35rem .2rem;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.semester-board-jump button {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: baseline;
+  white-space: nowrap;
+  gap: .15rem .4rem;
+  max-width: 18rem;
+  padding: .4rem .65rem;
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius-md);
+  background: var(--sp-surface);
+  color: var(--sp-text);
+  text-align: left;
+  font: inherit;
+  font-size: .9rem;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.semester-board-jump button strong { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.semester-board-jump button span { color: var(--sp-text-muted); white-space: nowrap; }
+.semester-board-jump button:hover { border-color: var(--sp-accent); }
+.semester-board-jump button.is-drop-target { background: var(--sp-accent-soft); border-color: var(--sp-accent); }
+
+.semester-board-columns {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 18rem;
+  grid-auto-columns: clamp(16rem, 27cqw, 22rem);
+  gap: .8rem;
+  min-height: 0;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: .9rem 1.4rem 1.15rem;
+  scroll-padding-inline: 1.4rem;
+}
+
+.semester-board-column {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius-lg);
+  background: var(--sp-surface-subtle);
+}
+
+.semester-board-column.is-drop-target { border-color: var(--sp-accent); box-shadow: inset 0 0 0 1px var(--sp-accent); }
+.semester-board-column > header { flex: 0 0 auto; padding: .85rem .8rem; background: var(--sp-surface); border-bottom: 1px solid var(--sp-border); }
+.semester-board-column-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: .25rem; }
+.semester-board-column-heading > div:first-child { min-width: 0; overflow-wrap: anywhere; }
+.semester-board-column-actions { display: flex; align-items: center; flex: none; }
+.semester-board-column-heading span { color: var(--sp-accent); font-size: .88rem; font-weight: 650; }
+.semester-board-column h2 {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  margin: .1rem 0 .45rem;
+  font-size: 1.15rem;
+  line-height: 1.22;
+  overflow-wrap: anywhere;
+}
+.semester-board-column .sp-dual-progress { position: relative; }
+.semester-board-column .sp-dual-progress__legend { gap: .2rem .55rem; flex-wrap: wrap; }
+.semester-board-column .sp-dual-progress__header { flex-wrap: wrap; }
+
+.semester-board-module-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: .7rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+}
+
+.semester-board-module-list { display: grid; gap: .55rem; padding: 0; margin: 0; list-style: none; }
+.semester-board-module {
+  position: relative;
+  min-width: 0;
+  padding: .6rem .65rem;
+  border: 1px solid var(--sp-border);
+  border-radius: var(--sp-radius-md);
+  background: var(--sp-surface);
+  box-shadow: var(--sp-shadow-sm);
+  cursor: grab;
+}
+
+.semester-board-module:hover { border-color: var(--sp-border-strong); }
+.semester-board-module.is-dragging { opacity: .48; }
+.semester-board-module.is-drop-before::before,
+.semester-board-module.is-drop-after::after {
+  content: "";
+  position: absolute;
+  inset-inline: .25rem;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--sp-accent);
+  pointer-events: none;
+}
+.semester-board-module.is-drop-before::before { top: -.35rem; }
+.semester-board-module.is-drop-after::after { bottom: -.35rem; }
+
+.semester-board-module-top { display: flex; justify-content: space-between; align-items: center; gap: .45rem; }
+.semester-board-module-code { display: flex; align-items: center; gap: .3rem; min-width: 0; overflow-wrap: anywhere; font: 600 .82rem var(--sp-font-mono); color: var(--sp-text-muted); }
+.semester-board-module-code .sp-icon { flex: none; }
+.semester-board-module-credits { font-size: .88rem; white-space: nowrap; }
+.semester-board-module h3 { margin: .28rem 0; font-size: 1rem; line-height: 1.28; overflow-wrap: anywhere; }
+.semester-board-module p { margin: .3rem 0; font-size: .84rem; color: var(--sp-text-muted); }
+.semester-board-module-name {
+  padding: 0;
+  border: 0;
+  border-radius: var(--sp-radius-sm);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.semester-board-module-name:hover { color: var(--sp-accent); text-decoration: underline; }
+.semester-board-module .semester-board-offering { display: flex; align-items: flex-start; gap: .3rem; color: var(--sp-warning); }
+.semester-board-module-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .25rem; margin-top: .2rem; }
+.semester-board-module-actions { display: flex; margin-inline-start: auto; align-items: center; }
+
+.semester-board-drop-zone {
+  min-height: 2.4rem;
+  display: grid;
+  place-items: center;
+  margin-top: .5rem;
+  border: 1px dashed transparent;
+  border-radius: var(--sp-radius-md);
+  color: var(--sp-text-muted);
+  font-size: .86rem;
+}
+.semester-board-drop-zone:not(:empty) { border-color: var(--sp-border-strong); }
+.semester-board-column.is-drop-target .semester-board-drop-zone { color: var(--sp-accent); border-color: var(--sp-accent); }
+.semester-board > .sp-sr-only { inset: 0 auto auto 0; }
+
+.semester-board-toolbar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .55rem;
+  padding-inline: .8rem;
+  border-bottom: 1px solid var(--sp-border);
+}
+
+.semester-board-toolbar > .sp-button[aria-pressed="true"] {
+  border-color: var(--sp-accent);
+  background: var(--sp-accent-soft);
+}
+
+.semester-board[data-density="compact"] .semester-board-columns {
+  grid-auto-columns: 16rem;
+  grid-auto-columns: clamp(16rem, 26cqw, 21rem);
+  gap: .45rem;
+  padding-block: .45rem .6rem;
+}
+
+.semester-board[data-density="compact"] .semester-board-column > header {
+  padding: .38rem .55rem;
+}
+
+.semester-board[data-density="compact"] .semester-board-column h2 {
+  margin-bottom: .28rem;
+}
+
+.semester-board[data-density="compact"] .semester-board-column .sp-dual-progress {
+  gap: .22rem;
+}
+
+.semester-board[data-density="compact"] .sp-dual-progress__header {
+  gap: .2rem .4rem;
+  font-size: .77rem;
+  line-height: 1.2;
+}
+
+.semester-board[data-density="compact"] .sp-dual-progress__legend {
+  justify-content: flex-start;
+  gap: .15rem .4rem;
+}
+
+.semester-board[data-density="compact"] .sp-dual-progress__track {
+  height: .35rem;
+}
+
+.semester-board[data-density="compact"] .semester-board-module-scroll {
+  padding: .35rem;
+}
+
+.semester-board[data-density="compact"] .semester-board-module-list {
+  gap: .3rem;
+}
+
+.semester-board[data-density="compact"] .semester-board-module {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: .35rem;
+  padding: .27rem .45rem .15rem;
+}
+
+.semester-board[data-density="compact"] .semester-board-module-top {
+  display: contents;
+}
+
+.semester-board[data-density="compact"] .semester-board-module-code {
+  grid-area: 1 / 1;
+  max-width: 9.5em;
+}
+
+.semester-board[data-density="compact"] .semester-board-module-code > span,
+.semester-board[data-density="compact"] .semester-board-module-area {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.semester-board[data-density="compact"] .semester-board-module-area {
+  grid-area: 1 / 2;
+  margin: 0;
+}
+
+.semester-board[data-density="compact"] .semester-board-module-credits {
+  grid-area: 1 / 3;
+}
+
+.semester-board[data-density="compact"] .semester-board-module h3,
+.semester-board[data-density="compact"] .semester-board-offering,
+.semester-board[data-density="compact"] .semester-board-module-footer {
+  grid-column: 1 / -1;
+  margin-block: .08rem;
+}

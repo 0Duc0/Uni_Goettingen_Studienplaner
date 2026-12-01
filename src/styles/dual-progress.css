@@ -1,0 +1,95 @@
+/* Shared planned/passed scale ------------------------------------------------ */
+
+.sp-dual-progress {
+  /* 3:1 against the light track while remaining visibly blue-grey. */
+  --progress-planned: #688aac;
+  display: grid;
+  gap: 0.45rem;
+  min-width: 0;
+  width: 100%;
+}
+
+.sp-dual-progress__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-space-3);
+  min-width: 0;
+  font-size: var(--sp-font-xs);
+}
+
+.sp-dual-progress__label {
+  min-width: 0;
+  color: var(--sp-text);
+  font-weight: 650;
+}
+
+.sp-dual-progress__legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.35rem 0.8rem;
+  color: var(--sp-text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.sp-dual-progress__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  white-space: nowrap;
+}
+
+.sp-dual-progress__legend-item i {
+  width: 0.6rem;
+  height: 0.6rem;
+  background: var(--progress-planned);
+  border-radius: 999px;
+}
+
+.sp-dual-progress__legend-item--passed i {
+  background: var(--sp-success);
+}
+
+.sp-dual-progress__legend-item strong {
+  color: var(--sp-text);
+  font-weight: 700;
+}
+
+.sp-dual-progress__track {
+  position: relative;
+  height: 0.65rem;
+  overflow: hidden;
+  background: var(--sp-surface-interactive);
+  border: 1px solid var(--sp-border);
+  border-radius: 999px;
+}
+
+.sp-dual-progress__fill {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  display: block;
+  border-radius: inherit;
+  transition: width var(--sp-duration-normal) var(--sp-ease);
+}
+
+.sp-dual-progress__fill--planned {
+  background: var(--progress-planned);
+}
+
+.sp-dual-progress__fill--passed {
+  background: var(--sp-success);
+  border-inline-end: 2px solid var(--sp-surface-interactive);
+}
+
+:root[data-theme="dark"] .sp-dual-progress {
+  --progress-planned: #7898b7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) .sp-dual-progress,
+  :root[data-theme="system"] .sp-dual-progress {
+    --progress-planned: #7898b7;
+  }
+}

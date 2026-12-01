@@ -1,0 +1,165 @@
+{
+  "checkedAt": "2026-11-06",
+  "sources": [
+    {
+      "id": "2fba-allgemeiner-teil-psto-am-i-50-2022",
+      "title": "Zwei-Fächer-Bachelor: Allgemeiner Teil, AM I 50/2022",
+      "url": "https://www.uni-goettingen.de/de/671010.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/8b47bb678060096256658b3f030b1426.pdf/2F%C3%A4BA_PStO_AllgemTeil_2022.pdf",
+      "file": "2fba-allgemeiner-teil-psto-am-i-50-2022.pdf",
+      "sha256": "95693a47e8cf515cd01fc3bb8eee22f178e532920920763359b570176f2bced0",
+      "sizeBytes": 234359,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "2fba-professionalisierungsbereich-psto-am-i-20-2026",
+      "title": "Zwei-Fächer-Bachelor: Anlage III, AM I 20/2026",
+      "url": "https://www.uni-goettingen.de/de/709712.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/7cdd8dad82cd4738e0ed5ed3912718d3.pdf/Anlagen_III.1-4%20AM%202026-20.pdf",
+      "file": "2fba-professionalisierungsbereich-psto-am-i-20-2026.pdf",
+      "sha256": "8e6c8549d2bad7a5b720757e653f4b1198c5ffd71ae904e55c093f6825056d18",
+      "sizeBytes": 550988,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "2fba-lehramt-professionalisierung-modulverzeichnis-am-ii-13-2025",
+      "title": "Lehramt und Lehramt PluS: Modulverzeichnis, AM II 13/2025",
+      "url": "https://www.uni-goettingen.de/de/703457.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/e90e4519742bd5b96e9ae9a8ecec3ce6.pdf/Prof.bereich_LehramtPlus_2FBA_AM13_2025.pdf",
+      "file": "2fba-lehramt-professionalisierung-modulverzeichnis-am-ii-13-2025.pdf",
+      "sha256": "c4992cd19dd7cacf5958b2a8bc1e90a1bd40d73fc737869c7578464541ace56c",
+      "sizeBytes": 272554,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "caf-2fba-psto-am-i-37-2024",
+      "title": "Chinesisch als Fremdsprache: Fachbestimmungen, AM I 37/2024",
+      "url": "https://www.uni-goettingen.de/de/693066.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/dc9cf9018fc0f436b60e529dd321a6cd.pdf/Ostasienwiss_ChaF_AM2024.pdf",
+      "file": "caf-2fba-psto-am-i-37-2024.pdf",
+      "sha256": "9706d3c5ac3d24390c1847e4971714b5ea873d6c1a1d5b6cf6b845472946119f",
+      "sizeBytes": 172631,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "caf-2fba-modulverzeichnis-am-ii-18-2024",
+      "title": "Chinesisch als Fremdsprache: Modulverzeichnis, AM II 18/2024",
+      "url": "https://www.uni-goettingen.de/de/693067.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/1cbcba35fee69475a6a27d7a12d93e82.pdf/OAW_ChaF_AM18_2024.pdf",
+      "file": "caf-2fba-modulverzeichnis-am-ii-18-2024.pdf",
+      "sha256": "04713c54425de993a689b4fb094f416ba8e1ac7add0874e09f6993b8ae54cf24",
+      "sizeBytes": 173547,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "erdkunde-lehramt-psto-am-i-30-2025",
+      "title": "Erdkunde: Fachbestimmungen, AM I 30/2025",
+      "url": "https://www.uni-goettingen.de/de/703583.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/e9670bb0ca42d4bab792e83f19dccbc6.pdf/Erdkunde_AM2025.pdf",
+      "file": "erdkunde-lehramt-psto-am-i-30-2025.pdf",
+      "sha256": "c1cd04a69af9d46224f67a3869b2dfe4208e0a2429b8e0547d71379053dc1e11",
+      "sizeBytes": 197608,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "erdkunde-lehramt-modulverzeichnis-am-ii-13-2025",
+      "title": "Erdkunde: Modulverzeichnis, AM II 13/2025",
+      "url": "https://www.uni-goettingen.de/de/703430.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/d539c2555d3071cf769fca7c9f403470.pdf/Erdkunde_AM13_2025.pdf",
+      "file": "erdkunde-lehramt-modulverzeichnis-am-ii-13-2025.pdf",
+      "sha256": "ec06f942e96bb94c38fbc571cda80f70666827c43381c66bf823c0aa6b628f0a",
+      "sizeBytes": 94324,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "moderne-sinologie-psto-am-i-38-2024",
+      "title": "Moderne Sinologie: PStO, AM I 38/2024",
+      "url": "https://www.uni-goettingen.de/de/697994.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/2088ff73e84c9cfd0eef0df2ffd67db9.pdf/BA%20OAW-ModSinologie%20PStO%20AM2024.pdf",
+      "file": "moderne-sinologie-psto-am-i-38-2024.pdf",
+      "sha256": "904d0101c2cad1f49d279ddcc2fdf24bd9a4f4c0ac60228a089e9777f8a09202",
+      "sizeBytes": 256045,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "moderne-sinologie-modulverzeichnis-am-ii-19-2024",
+      "title": "Moderne Sinologie: Modulverzeichnis, AM II 19/2024",
+      "url": "https://www.uni-goettingen.de/de/692601.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/14b91b39d18b40f6b22e2abd4f44815c.pdf/ModulVZ_OAW-ModSinologie_BA_2024.pdf",
+      "file": "moderne-sinologie-modulverzeichnis-am-ii-19-2024.pdf",
+      "sha256": "3de8a82b6348a2526b95d6b7c6082b0236da30e1f5bbf62f54edd4fe7ec2095f",
+      "sizeBytes": 575163,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "modernes-china-2fba-psto-am-i-37-2024",
+      "title": "Modernes China: Fachbestimmungen, AM I 37/2024",
+      "url": "https://www.uni-goettingen.de/de/693070.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/8b7ca4ae282b60b9c91e444f230f61f9.pdf/Ostasienwiss_ModChina_AM2024.pdf",
+      "file": "modernes-china-2fba-psto-am-i-37-2024.pdf",
+      "sha256": "d31d2243d58d4f3f1a374562b85737ac73ea26bec2be7b1dd189a664ebbe390a",
+      "sizeBytes": 173590,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "modernes-china-2fba-modulverzeichnis-am-ii-18-2024",
+      "title": "Modernes China: Modulverzeichnis, AM II 18/2024",
+      "url": "https://www.uni-goettingen.de/de/693071.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/5798470ad560ed8b17091ff9e87ce4da.pdf/OAW_ModChina_AM18_2024.pdf",
+      "file": "modernes-china-2fba-modulverzeichnis-am-ii-18-2024.pdf",
+      "sha256": "68801ef81a485dc96a3d5214c8392ec7aeb055c1774843b27f58e87f72752822",
+      "sizeBytes": 220041,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "sport-2fba-psto-am-i-30-2025",
+      "title": "Sport/Sportwissenschaften: Fachbestimmungen, AM I 30/2025",
+      "url": "https://www.uni-goettingen.de/de/703607.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/cdb0bbacad1018cba14ac0c46772c2a8.pdf/Sport_AM2025.pdf",
+      "file": "sport-2fba-psto-am-i-30-2025.pdf",
+      "sha256": "21e037eca582a5e55896b4343a3dcdfdb91e0cbe6feb8eb6ffc97b381ac68b67",
+      "sizeBytes": 211491,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "sport-2fba-modulverzeichnis-am-ii-13-2025",
+      "title": "Sport/Sportwissenschaften: Modulverzeichnis, AM II 13/2025",
+      "url": "https://www.uni-goettingen.de/de/703455.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/abe04f9e100938c5f17925701433d6d8.pdf/Sport_AM13_2025.pdf",
+      "file": "sport-2fba-modulverzeichnis-am-ii-13-2025.pdf",
+      "sha256": "a531f67bf180e5c59ef18cb07403fc2d4012552ddc44de32af0c675d5dc75a87",
+      "sizeBytes": 221180,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "vwl-2fba-psto-am-i-35-2025",
+      "title": "VWL Zwei-Fächer: Fachbestimmungen, AM I 35/2025",
+      "url": "https://www.uni-goettingen.de/de/704296.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/717aa63b392a9cea7847920cc7e3faac.pdf/VWL_AM2025_2.pdf",
+      "file": "vwl-2fba-psto-am-i-35-2025.pdf",
+      "sha256": "f9cff4132bee009c476291788a4541e9c23b950475abc3c7d5cc6ee68cae7262",
+      "sizeBytes": 561160,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "vwl-2fba-modulverzeichnis-am-ii-16-2025",
+      "title": "VWL Zwei-Fächer: Modulverzeichnis, AM II 16/2025",
+      "url": "https://www.uni-goettingen.de/de/704380.html",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/df13279ce1723e18b278ec74c73412c4.pdf/VWL_AM016_2025.pdf",
+      "file": "vwl-2fba-modulverzeichnis-am-ii-16-2025.pdf",
+      "sha256": "dfcb987d1c1b07b391e0cc632e6f0b02cb8c7e1c27b2b536f89db9e3b047f835",
+      "sizeBytes": 790301,
+      "notes": "Konsolidierte amtliche Fassung gemäß am 06.11.2026 verlinkter Ordnungsübersicht."
+    },
+    {
+      "id": "lehramt-faecherkombinationen",
+      "title": "Lehramt: reguläre und genehmigungspflichtige Fächerkombinationen",
+      "url": "https://www.uni-goettingen.de/de/document/download/e3aff3820292bda6d931937055651dae.pdf/Faecherkombitabelle_Lehramt_Sept2020.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/e3aff3820292bda6d931937055651dae.pdf/Faecherkombitabelle_Lehramt_Sept2020.pdf",
+      "file": "lehramt-faecherkombinationen.pdf",
+      "sha256": "a727696e4a3a1b9fcd9d125c2c096a7952118adc1006e4df2a661cbb009b73c0",
+      "sizeBytes": 522978,
+      "notes": "Weiterhin von aktuellen Studienangebotsseiten verlinkt; Stand der Tabelle 2020, keine individuelle Zulassungsentscheidung."
+    }
+  ]
+}

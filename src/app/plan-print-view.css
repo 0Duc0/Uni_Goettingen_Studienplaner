@@ -1,0 +1,201 @@
+.plan-print-view {
+  display: none;
+}
+
+@media print {
+  .planner-page {
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    min-height: 0 !important;
+    overflow: visible !important;
+    background: #fff !important;
+  }
+
+  .planner-page > :not(.plan-print-view),
+  .sp-overlay {
+    display: none !important;
+  }
+
+  .plan-print-view {
+    display: block !important;
+    width: 100%;
+    color: #101828;
+    background: #fff;
+    font-size: 9pt;
+    line-height: 1.35;
+  }
+
+  .plan-print-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 10mm;
+    padding-bottom: 4mm;
+    border-bottom: 1.5pt solid #344054;
+  }
+
+  .plan-print-header h1,
+  .plan-print-header p,
+  .plan-print-header dl,
+  .plan-print-semester h2,
+  .plan-print-semester p {
+    margin: 0;
+  }
+
+  .plan-print-header h1 {
+    margin: 0.5mm 0 1mm;
+    font-size: 18pt;
+    line-height: 1.15;
+  }
+
+  .plan-print-header > div > p:last-child {
+    color: #475467;
+    font-size: 9.5pt;
+  }
+
+  .plan-print-kicker {
+    color: #344054;
+    font-size: 7.5pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .plan-print-header dl {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 5mm;
+  }
+
+  .plan-print-header dl div {
+    min-width: 17mm;
+  }
+
+  .plan-print-header dt {
+    color: #475467;
+    font-size: 7.5pt;
+  }
+
+  .plan-print-header dd {
+    margin: 0.5mm 0 0;
+    font-size: 11pt;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .plan-print-semesters {
+    display: grid;
+    gap: 5mm;
+    margin-top: 5mm;
+  }
+
+  .plan-print-semester {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .plan-print-semester__header {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 8mm;
+    margin-bottom: 1.5mm;
+    break-after: avoid;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .plan-print-semester__header h2 {
+    font-size: 11pt;
+    line-height: 1.2;
+  }
+
+  .plan-print-semester__header p {
+    color: #475467;
+    font-size: 8pt;
+  }
+
+  .plan-print-semester__header > p:last-child {
+    flex: 0 0 auto;
+    color: #344054;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .plan-print-semester table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+  }
+
+  .plan-print-semester thead {
+    display: table-header-group;
+  }
+
+  .plan-print-semester tr {
+    break-inside: avoid;
+  }
+
+  .plan-print-semester th,
+  .plan-print-semester td {
+    padding: 1.5mm 2mm;
+    text-align: start;
+    vertical-align: top;
+    border-bottom: 0.5pt solid #c7cdd6;
+    overflow-wrap: anywhere;
+  }
+
+  .plan-print-semester thead th {
+    color: #344054;
+    background: #f2f4f7;
+    font-size: 7.5pt;
+    font-weight: 700;
+  }
+
+  .plan-print-semester th:first-child,
+  .plan-print-semester td:first-child {
+    width: 20%;
+  }
+
+  .plan-print-semester th:nth-child(3),
+  .plan-print-semester td:nth-child(3) {
+    width: 10%;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .plan-print-semester th:last-child,
+  .plan-print-semester td:last-child {
+    width: 22%;
+  }
+
+  .plan-print-semester tbody td:first-child {
+    font-family: var(--sp-font-mono);
+    font-size: 8pt;
+  }
+
+  .plan-print-semester tfoot th,
+  .plan-print-semester tfoot td {
+    padding-top: 1.8mm;
+    color: #344054;
+    font-weight: 700;
+    border-bottom-color: #667085;
+  }
+
+  .plan-print-semester__empty {
+    padding: 2.5mm;
+    color: #475467;
+    border: 0.5pt solid #c7cdd6;
+  }
+
+  .plan-print-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 8mm;
+    margin-top: 6mm;
+    padding-top: 2.5mm;
+    color: #475467;
+    border-top: 0.5pt solid #98a2b3;
+    font-size: 7.5pt;
+  }
+}

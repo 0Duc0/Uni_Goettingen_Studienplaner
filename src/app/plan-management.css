@@ -1,0 +1,17 @@
+.plan-switcher { position:relative; min-width:0; max-width:100%; }
+.plan-switcher__trigger { display:flex; align-items:center; gap:12px; max-width:100%; min-height:36px; padding:4px 8px; margin-left:-8px; border:1px solid transparent; border-radius:8px; color:var(--sp-text); background:transparent; cursor:pointer; }
+.plan-switcher__trigger:hover,.plan-switcher__trigger[aria-expanded="true"] { background:var(--sp-surface-interactive); border-color:var(--sp-border); }
+.plan-switcher__trigger strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.plan-switcher__trigger svg { flex:none; font-size:16px; color:var(--sp-text-muted); }
+.plan-switcher__menu { position:absolute; top:calc(100% + 10px); left:0; width:min(360px,calc(100vw - 140px)); max-height:calc(100vh - 110px); overflow:auto; padding:7px; background:var(--sp-surface-raised); border:1px solid var(--sp-border); border-radius:12px; box-shadow:var(--sp-shadow-lg); z-index:60; }
+.plan-switcher__caption { margin:6px 10px 8px; font-size:12px; font-weight:650; color:var(--sp-text-muted); }
+.plan-switcher__plans { max-height:230px; overflow-y:auto; }
+.plan-switcher__menu button { display:flex; align-items:center; gap:10px; width:100%; min-height:39px; padding:8px 10px; color:var(--sp-text); background:transparent; border:0; border-radius:7px; text-align:left; cursor:pointer; font-size:14px; }
+.plan-switcher__menu button:hover,.plan-switcher__menu button:focus-visible { background:var(--sp-accent-soft); outline:2px solid var(--sp-focus); outline-offset:-2px; }
+.plan-switcher__menu button>svg,.plan-switcher__check { width:18px; flex:none; }
+.plan-switcher__menu button>span:last-child { min-width:0; }
+.plan-context .plan-switcher__menu strong { display:block; overflow-wrap:anywhere; font-size:14px; }
+.plan-switcher__menu small { display:block; margin-top:3px; color:var(--sp-text-muted); font-size:12px; }
+.plan-switcher__menu button:disabled { opacity:.5; cursor:default; }
+.plan-switcher__separator { margin:6px 3px; border-top:1px solid var(--sp-border); }
+.plan-details-form { display:grid; gap:18px; }

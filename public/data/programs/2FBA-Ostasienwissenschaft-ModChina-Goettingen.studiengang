@@ -1,0 +1,112 @@
+#STUDIENPLANER-ERWEITERUNG-V2
+#META type=SUBJECT
+#META id=goe-2fba-modernes-china
+#META origin=BUNDLED
+#META degree=goe-2fba
+#META credits=66
+#META degreeLevel=BACHELOR
+#META targetCredits=180
+#META regularSemesters=6
+#META initialSemesters=6
+#META teaching=false
+#META thesisEligible=true
+#META bundledExample=true
+#META incompatible=goe-2fba-chinesisch-als-fremdsprache
+#META variant=current|Geltende Fachstruktur|Vertiefungsbereiche werden im Assistenten separat ausgewählt.
+#META focus=ohne-fokus|Ohne fachliche Schwerpunktbezeichnung|24 C aus Einführungen und zugelassenen Wahlpflichtmodulen.|
+#META focusArea=ohne-fokus|einfuehrungen|Historische Einführungen|6|6|B.OAW.MS.05a und B.OAW.MS.05b.|code:B.OAW.MS.05a|code:B.OAW.MS.05b
+#META focusArea=ohne-fokus|wahl|Wahlpflichtmodule|18|18|Weitere zugelassene Module des Fachs.|prefix:B.OAW.MS.
+#META focus=geschichte|Vertiefungsbereich Geschichte|24 C Geschichte des vormodernen und modernen China.|
+#META focusArea=geschichte|geschichte|Geschichtsmodule|24|24|05a, 05b, 016 und 025.|code:B.OAW.MS.05a|code:B.OAW.MS.05b|code:B.OAW.MS.016|code:B.OAW.MS.025
+#META focus=politik|Vertiefungsbereich Politik|24 C Politik einschließlich einer 6-C-Ergänzung.|
+#META focusArea=politik|pflicht|Politik-Pflichtmodule|18|18|05b, 009 und 09a.|code:B.OAW.MS.05b|code:B.OAW.MS.009|code:B.OAW.MS.09a
+#META focusArea=politik|ergaenzung|Ergänzungsmodul|6|6|Ein zugelassenes Modul aus Recht, Gesellschaft, Wirtschaft oder S.RW.3502.|code:B.OAW.MS.10a|code:B.OAW.MS.14a|code:B.OAW.MS.15a|code:S.RW.3502
+#META focus=recht|Vertiefungsbereich Recht|24 C Recht einschließlich einer 6-C-Ergänzung.|
+#META focusArea=recht|pflicht|Recht-Pflichtmodule|18|18|05b, 010 und S.RW.3502.|code:B.OAW.MS.05b|code:B.OAW.MS.010|code:S.RW.3502
+#META focusArea=recht|ergaenzung|Ergänzungsmodul|6|6|Ein Modul aus Politik, Gesellschaft oder Wirtschaft.|code:B.OAW.MS.09a|code:B.OAW.MS.14a|code:B.OAW.MS.15a
+#META focus=wirtschaft|Vertiefungsbereich Wirtschaft|24 C Wirtschaft einschließlich einer 6-C-Ergänzung.|
+#META focusArea=wirtschaft|pflicht|Wirtschaft-Pflichtmodule|18|18|05b, 015 und 15a.|code:B.OAW.MS.05b|code:B.OAW.MS.015|code:B.OAW.MS.15a
+#META focusArea=wirtschaft|ergaenzung|Ergänzungsmodul|6|6|Ein Modul aus Politik, Recht, Gesellschaft oder S.RW.3502.|code:B.OAW.MS.09a|code:B.OAW.MS.10a|code:B.OAW.MS.14a|code:S.RW.3502
+#META focus=gesellschaft|Vertiefungsbereich Gesellschaft|24 C Gesellschaft einschließlich einer 6-C-Ergänzung.|
+#META focusArea=gesellschaft|pflicht|Gesellschaft-Pflichtmodule|18|18|05b, 014 und 14a.|code:B.OAW.MS.05b|code:B.OAW.MS.014|code:B.OAW.MS.14a
+#META focusArea=gesellschaft|ergaenzung|Ergänzungsmodul|6|6|Ein Modul aus Politik, Recht, Wirtschaft oder S.RW.3502.|code:B.OAW.MS.09a|code:B.OAW.MS.10a|code:B.OAW.MS.15a|code:S.RW.3502
+#META professionalProfile=china-fachwissenschaftlich|Fachwissenschaftliches Profil Modernes China|SUBJECT_SPECIFIC|goe-2fba-modernes-china|18|18|Mindestens zwei zusätzliche zugelassene Module; keine Doppelanrechnung mit dem Kerncurriculum.|
+#META professionalArea=china-fachwissenschaftlich|module|Zusätzliche fachwissenschaftliche Module|18|18|Mindestens zwei Module aus der Profilliste; bereits im Kerncurriculum verwendete Module dürfen nicht erneut gezählt werden.|prefix:B.OAW.
+#META note=Standardsprachweg für Studierende ohne Chinesisch als Erstsprache. Der Erstsprachenweg kann manuell abgebildet werden.
+#META moduleCatalog=goettingen-module-handbooks-2026
+program=Ostasienwissenschaft/Modernes China – Zwei-Fächer-Bachelor Göttingen
+description=Studienfach Ostasienwissenschaft/Modernes China im Göttinger Zwei-Fächer-Bachelor.
+version=3.0
+author=Duc
+date=2026-08-06
+profile.A.name=Modernes China – Kerncurriculum
+profile.A.description=66 C Kerncurriculum. Standardmäßig wird der Sprachweg für Nicht-Erstsprache Chinesisch abgebildet.
+profile.A.checkpoint=Die Kombination mit Ostasienwissenschaft/Chinesisch als Fremdsprache ist ausgeschlossen.
+profile.A.checkpoint=Für Erstsprachlerinnen und Erstsprachler gelten alternative Pflichtmodule im Umfang von 27 C.
+profile.A.area.Orientierung und Grundlagen=15;15;1;B.OAW.MC.005 und B.OAW.MS.30 sind Orientierungsmodule.;B.OAW.MC.005|B.OAW.MS.30
+profile.A.area.Sprachausbildung=27;27;2;Standardweg für Studierende ohne Chinesisch als Erstsprache.;B.OAW.MC.01|B.OAW.MC.002|B.OAW.MC.003|B.OAW.MC.004
+profile.A.area.Wahlpflichtbereich=24;60;20;Es ist ein zulässiger Wahlpflichtbereich oder Vertiefungsbereich im Umfang von mindestens 24 C zu erfüllen.;
+profile.B.name=Modernes China – Kerncurriculum
+profile.B.description=66 C Kerncurriculum. Standardmäßig wird der Sprachweg für Nicht-Erstsprache Chinesisch abgebildet.
+profile.B.checkpoint=Die Kombination mit Ostasienwissenschaft/Chinesisch als Fremdsprache ist ausgeschlossen.
+profile.B.checkpoint=Für Erstsprachlerinnen und Erstsprachler gelten alternative Pflichtmodule im Umfang von 27 C.
+profile.B.area.Orientierung und Grundlagen=15;15;1;B.OAW.MC.005 und B.OAW.MS.30 sind Orientierungsmodule.;B.OAW.MC.005|B.OAW.MS.30
+profile.B.area.Sprachausbildung=27;27;2;Standardweg für Studierende ohne Chinesisch als Erstsprache.;B.OAW.MC.01|B.OAW.MC.002|B.OAW.MC.003|B.OAW.MC.004
+profile.B.area.Wahlpflichtbereich=24;60;20;Es ist ein zulässiger Wahlpflichtbereich oder Vertiefungsbereich im Umfang von mindestens 24 C zu erfüllen.;
+
+code;name;credits;sws;offered;category;grading;color;description;edition;defaultA;eligibleA;defaultB;eligibleB
+B.OAW.MC.005;Einführung in das moderne China;12;4;Nach Modulangebot;Orientierung und Grundlagen;NUMERIC;orange;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Orientierung und Grundlagen;Orientierung und Grundlagen;Orientierung und Grundlagen;Orientierung und Grundlagen
+B.OAW.MS.30;Hilfsmittel der modernen Chinaforschung;3;2;Nach Modulangebot;Orientierung und Grundlagen;NUMERIC;orange;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Orientierung und Grundlagen;Orientierung und Grundlagen;Orientierung und Grundlagen;Orientierung und Grundlagen
+B.OAW.MC.01;Grundkurs Chinesisch I [A1.1];9;8;Nach Modulangebot;Sprachausbildung;NUMERIC;red;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Sprachausbildung;Sprachausbildung;Sprachausbildung;Sprachausbildung
+B.OAW.MC.002;Grundkurs Chinesisch II [A1];6;4;Nach Modulangebot;Sprachausbildung;NUMERIC;red;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Sprachausbildung;Sprachausbildung;Sprachausbildung;Sprachausbildung
+B.OAW.MC.003;Grundkurs Chinesisch III [A1.2];6;4;Nach Modulangebot;Sprachausbildung;NUMERIC;red;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Sprachausbildung;Sprachausbildung;Sprachausbildung;Sprachausbildung
+B.OAW.MC.004;Grundkurs Chinesisch IV [A2.1];6;4;Nach Modulangebot;Sprachausbildung;NUMERIC;red;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Sprachausbildung;Sprachausbildung;Sprachausbildung;Sprachausbildung
+B.OAW.MS.002c;Einführung in die Sprachwissenschaft des Chinesischen;6;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.09a;Politik des modernen China IIa;6;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.10a;Recht des modernen China IIa;6;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.14a;Gesellschaft des modernen China IIa;6;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.15a;Wirtschaft des modernen China IIa;6;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.02;Geistesgeschichte Chinas;6;6;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.02a;Geistesgeschichte Chinas: Konfuzianismus;3;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.02b;Geistesgeschichte Chinas: Daoismus;3;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.02c;Geistesgeschichte Chinas: Buddhismus;3;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.05a;Einführung in die Geschichte des vormodernen China;3;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.05b;Einführung in die Geschichte des modernen China;3;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.009;Politik des modernen China II;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.010;Recht des modernen China II;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.014;Gesellschaft des modernen China II;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.015;Wirtschaft des modernen China II;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.016;Einführung in die Ideengeschichte des modernen China;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.023;Einführung in die Kunst und Literatur des modernen China;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.024;Einführung in die Religionen des modernen China;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.025;Geschichte des modernen China II;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.029;Sprachwissenschaft des Chinesischen II;9;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+S.RW.3502;Einführung in das chinesische Recht – Göttinger Sommerschule;6;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.027;Filmzyklus;3;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.22;Kalligraphie;6;4;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.31;Sinologierelevante Sprachen I;6;4;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.32;Sinologierelevante Sprachen II;6;4;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.40;Themen der modernen Chinastudien;6;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.41;Einführung in die Translationswissenschaft Deutsch-Chinesisch;6;2;Nach Modulangebot;Wahlpflichtbereich;NUMERIC;brown;Modul des Kerncurriculums Ostasienwissenschaft/Modernes China. Die konkrete Wahl muss den zulässigen Wahlpflicht- oder Vertiefungsbereich erfüllen.;COMMON;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+2FBA.THESIS.MODERNES-CHINA;Bachelorarbeit Ostasienwissenschaft/Modernes China;12;0;Nach Modulangebot;Bachelorarbeit;NUMERIC;pink;Planungseintrag für die Bachelorarbeit im Studienfach Ostasienwissenschaft/Modernes China.;COMMON;Nicht angerechnet;Nicht angerechnet;Nicht angerechnet;Nicht angerechnet
+B.OAW.CAF.04;Methodische und linguistische Grundlagen der Fachdidaktik Chinesisch als Fremdsprache;6;4;jedes Jahr;Wahlpflichtbereich;NUMERIC;red;;CURRENT;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MC.001;Einführung in das moderne China;12;6;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.001;Einführung in das moderne China;12;6;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.001a;Einführung in die Politik des modernen China;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.001b;Einführung in das Recht des modernen China;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.001c;Einführung in die Gesellschaft des modernen China;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.001d;Einführung in die Wirtschaft des modernen China;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.001e;Einführung in die Sprachwissenschaft des Chinesischen;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.09;Politik des modernen China II;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.10;Recht des modernen China II;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.12;Modernes Chinesisch III;9;10;jedes Wintersemester;Wahlpflichtbereich;NUMERIC;red;;CURRENT;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.14;Gesellschaft des modernen China II;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.15;Wirtschaft des modernen China II;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.16;Einführung in die Ideengeschichte des modernen China;6;2;unregelmäßig;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.23;Einführung in die Kunst und Literatur des modernen China;6;2;unregelmäßig;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.24;Einführung in die Religionen des modernen China;6;2;unregelmäßig;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.25;Geschichte des modernen China II;6;2;unregelmäßig;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.29;Sprachwissenschaft des Chinesischen II;6;2;unregelmäßig;Wahlpflichtbereich;NUMERIC;red;;LEGACY;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.002;Einführung in das moderne China;12;4;jährlich;Wahlpflichtbereich;NUMERIC;red;;CURRENT;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.002a;Einführung in Politik und Recht des modernen China;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;CURRENT;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich
+B.OAW.MS.002b;Einführung in Gesellschaft und Wirtschaft des modernen China;6;2;jährlich;Wahlpflichtbereich;NUMERIC;red;;CURRENT;Nicht angerechnet;Nicht angerechnet|Wahlpflichtbereich;Wahlpflichtbereich;Wahlpflichtbereich

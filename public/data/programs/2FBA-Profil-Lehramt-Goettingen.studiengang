@@ -1,0 +1,90 @@
+#STUDIENPLANER-ERWEITERUNG-V2
+#META type=PROFILE
+#META id=goe-2fba-lehramt
+#META origin=BUNDLED
+#META degree=goe-2fba
+#META credits=36
+#META degreeLevel=BACHELOR
+#META targetCredits=180
+#META regularSemesters=6
+#META initialSemesters=6
+#META bundledExample=true
+#META variant=current|Geltende Profilstruktur|Lehramtbezogener Professionalisierungsbereich.
+#META note=Nur mit zwei als lehramtsfähig gekennzeichneten Fach-Extensions verwendbar.
+#META moduleCatalog=goettingen-module-handbooks-2026
+program=Lehramtbezogenes Profil – Zwei-Fächer-Bachelor Göttingen
+description=Separater Professionalisierungsbaustein für das lehramtbezogene Profil. Nur mit zwei als Lehramtsfach gekennzeichneten Studienfach-Extensions kombinierbar.
+version=3.0
+author=Duc
+date=2026-08-06
+profile.A.name=Lehramtbezogenes Profil
+profile.A.description=36 C aus Fachdidaktik beider Fächer, Bildungswissenschaften und Optionalbereich.
+profile.A.checkpoint=Beide Studienfächer müssen als Lehramtsfächer gekennzeichnet und als zulässige Kombination immatrikulierbar sein.
+profile.A.area.Fachdidaktik Fach A=3;12;1;Fachdidaktische oder schulbezogene Vermittlungskompetenz in Fach A mit wenigstens 3 C.;
+profile.A.area.Fachdidaktik Fach B=3;12;2;Fachdidaktische oder schulbezogene Vermittlungskompetenz in Fach B mit wenigstens 3 C.;
+profile.A.area.Bildungswissenschaften=20;20;3;B.BW.010 mit 6 C, B.BW.020 mit 9 C und B.BW.030 mit 5 C.;B.BW.010|B.BW.020|B.BW.030
+profile.A.area.Optionalbereich=10;30;20;Wenigstens 10 C aus dem zulässigen Optional- und Schlüsselkompetenzangebot.;
+profile.B.name=Lehramtbezogenes Profil
+profile.B.description=36 C aus Fachdidaktik beider Fächer, Bildungswissenschaften und Optionalbereich.
+profile.B.checkpoint=Beide Studienfächer müssen als Lehramtsfächer gekennzeichnet und als zulässige Kombination immatrikulierbar sein.
+profile.B.area.Fachdidaktik Fach A=3;12;1;Fachdidaktische oder schulbezogene Vermittlungskompetenz in Fach A mit wenigstens 3 C.;
+profile.B.area.Fachdidaktik Fach B=3;12;2;Fachdidaktische oder schulbezogene Vermittlungskompetenz in Fach B mit wenigstens 3 C.;
+profile.B.area.Bildungswissenschaften=20;20;3;B.BW.010 mit 6 C, B.BW.020 mit 9 C und B.BW.030 mit 5 C.;B.BW.010|B.BW.020|B.BW.030
+profile.B.area.Optionalbereich=10;30;20;Wenigstens 10 C aus dem zulässigen Optional- und Schlüsselkompetenzangebot.;
+
+code;name;credits;sws;offered;category;grading;color;description;edition;defaultA;eligibleA;defaultB;eligibleB
+B.BW.010;Bildungswissenschaftliche Grundlagen;6;4;Nach Angebot;Bildungswissenschaften;PASS_FAIL;yellow;Modul des lehramtbezogenen Professionalisierungsbereichs oder des Zusatzangebots Lehramt PluS.;COMMON;Bildungswissenschaften;Bildungswissenschaften;Bildungswissenschaften;Bildungswissenschaften
+B.BW.020;Handlungsfeld Schule und Allgemeines Schulpraktikum;9;6;Nach Angebot;Bildungswissenschaften;PASS_FAIL;yellow;Modul des lehramtbezogenen Professionalisierungsbereichs oder des Zusatzangebots Lehramt PluS.;COMMON;Bildungswissenschaften;Bildungswissenschaften;Bildungswissenschaften;Bildungswissenschaften
+B.BW.030;Praktikum in einem Betrieb, einer sozialen Einrichtung oder einem Sportverein;5;1;Nach Angebot;Bildungswissenschaften;PASS_FAIL;yellow;Modul des lehramtbezogenen Professionalisierungsbereichs oder des Zusatzangebots Lehramt PluS.;COMMON;Bildungswissenschaften;Bildungswissenschaften;Bildungswissenschaften;Bildungswissenschaften
+B.BW.010a;Einführung in die Pädagogische Psychologie;3;2;Nach Angebot;Optionalbereich;PASS_FAIL;yellow;Modul des lehramtbezogenen Professionalisierungsbereichs oder des Zusatzangebots Lehramt PluS.;COMMON;Optionalbereich;Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.911;LA-PluS: Selbstverständnis und professioneller Habitus von Lehrer*innen;3;2;Nach Angebot;Optionalbereich;PASS_FAIL;yellow;Modul des lehramtbezogenen Professionalisierungsbereichs oder des Zusatzangebots Lehramt PluS.;COMMON;Optionalbereich;Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.912;LA-PluS: Kommunikative Gestaltung von Lehr- und Lernprozessen;3;2;Nach Angebot;Optionalbereich;PASS_FAIL;yellow;Modul des lehramtbezogenen Professionalisierungsbereichs oder des Zusatzangebots Lehramt PluS.;COMMON;Optionalbereich;Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.913;LA-PluS: Fördern und Beraten;3;2;Nach Angebot;Optionalbereich;PASS_FAIL;yellow;Modul des lehramtbezogenen Professionalisierungsbereichs oder des Zusatzangebots Lehramt PluS.;COMMON;Optionalbereich;Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.917;LA-PluS: Medienbildung;3;2;Nach Angebot;Optionalbereich;PASS_FAIL;yellow;Modul des lehramtbezogenen Professionalisierungsbereichs oder des Zusatzangebots Lehramt PluS.;COMMON;Optionalbereich;Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.937;LA-PluS: Differenz und Ungleichheiten. Einführung in die Ungleichheitsforschung und aktuelle Reformentwicklungen;3;2;jedes Wintersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.938a;LA-PluS: Dis/ability: behinderungsbedingte Benachteiligungen in Schule und Unterricht;3;2;jedes Sommersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.938b;LA-PluS: race, class und gender: Intersektionale Perspektiven auf Schule und Unterricht;3;2;jedes Sommersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.938c;LA-PluS: Sprachenbezogene Ungleichheiten in Schule und Unterricht;3;2;jedes Sommersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.939a;LA-PluS: Adressierungen und De-/ Kategorisierungen im inklusiven Unterricht;4;3;jedes Wintersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.939b;LA-PluS: Adressierungen und Privilegierungen/ Diskriminierungen im inklusiven Unterricht;4;3;jedes Wintersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.939c;LA-PluS: Mehrsprachigkeit und Sprachenbildung im inklusiven Unterricht;4;3;jedes Wintersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.940a;LA-PluS: Inklusiven Unterricht gestalten und De-/ Kategorisierung reflektieren;6;3;jedes Sommersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.940b;LA-PluS: Inklusiven Unterricht gestalten und Privilegierungen/Diskriminierungen reflektieren;6;3;jedes Sommersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Div.940c;LA-PluS: Sprachbildung gestalten und Mehrsprachigkeit im Unterricht reflektieren;6;3;jedes Sommersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.902;LA-PluS Praxismodul: Schulpraktische Arbeit & Unterrichtserfahrung;6;1;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.902a;LA-PluS Praxismodul Digitale Bildung: Schulpraktische Arbeit & Unterrichtsentwicklung;6;1;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.914;LA-PluS: Erziehung und Konfliktlösung;3;2;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.915;LA-PluS: Interkulturelle Kompetenz;3;2;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.916;LA-PluS: Unterrichtsentwicklung;3;2;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.918;LA-PluS: Schulentwicklung;3;2;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.919;LA-PluS: Berufsfeldbezogene Zusatzqualifikationen;4;3;jedes Semester;Optionalbereich;NUMERIC;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.920;LA-PluS Kreativitäts-Modul: Innovative Lehr- und Lernwege;4;2;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.920a;LA-PluS Kreativitäts-Modul Digitale Bildung: Innovative Lehr- und Lernwege;4;2;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Geg.16;Allgemeine Geographie;6;4;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Pol.102;Einführung in das Politische System der BRD und die Internationalen Beziehungen;7;4;jedes Wintersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.921;Fachwissenschaftliche und fachdidaktische Aspekte des Faches Geschichte in der Gesellschaftslehre;5;4;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.922;Fachwissenschaftliche und fachdidaktische Aspekte des Faches Erdkunde in der Gesellschaftslehre;5;4;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.923;Fachwissenschaftliche und fachdidaktische Aspekte des Faches Politik/Wirtschaft in der Gesellschaftslehre;5;4;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.924;Praxismodul Gesellschaftslehre;6;3;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.925;Fachwissenschaftliche und fachdidaktische Grundlagen Biologie;5;4;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.926;Fachwissenschaftliche und fachdidaktische Grundlagen Chemie;5;4;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.927;Fachwissenschaftliche und fachdidaktische Grundlagen Physik;5;4;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.928;Praxismodul Unterrichten von Naturwissenschaften;6;3;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.929;Introduction to Content and Language Integrated Learning;4;2;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.930;Bilingual Social Sciences - in Theory;6;2;jedes Wintersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.931;Bilingual Social Sciences - in Practice;6;3;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.932;Teaching Natural Science Subjects;6;4;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.933;Praxismodul Teaching Natural Science Subjects;6;3;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.934;Grundlagen Nachhaltiger Entwicklung und Bildung für Nachhaltige Entwicklung (BNE) I;6;4;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.935;Vertiefung - Bildung für Nachhaltige Entwicklung (BNE) II;4;2;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SPL.936;Praxismodul - Bildung für Nachhaltige Entwicklung (BNE);6;3;jährlich;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+M.Inf.1609;Informatikgrundlagen für Lehramtsstudierende ohne Fach Informatik;6;4;jedes Sommersemester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.921;LA-PluS: Berufsfeldbezogene Zusatzqualifikationen;3;2;jedes Semester;Optionalbereich;NUMERIC;green;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.902b;LA-PluS Praxismodul Diversität;6;1;jedes Semester;Optionalbereich;NUMERIC;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.910;LA-PluS: Diversität;3;2;jedes Semester;Optionalbereich;NUMERIC;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.920b;LA-PluS Kreativitäts-Modul Diversität: Praxisvorbereitung;4;2;jedes Semester;Optionalbereich;NUMERIC;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Forst.1213;Nachhaltigkeit - Grundlagen;3;2;jedes Semester;Optionalbereich;NUMERIC;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Geg.24;Einführung in die schulische Geographiedidaktik;3;2;jedes Sommersemester;Optionalbereich;NUMERIC;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.1;Einführung in die Schulpädagogik;6;4;jedes Semester;Optionalbereich;NUMERIC;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.20;Schulpraktikum;8;3;jedes Semester;Optionalbereich;NUMERIC;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.30;Orientierungspraktikum;6;1;jedes Semester;Optionalbereich;PASS_FAIL;green;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich

@@ -1,0 +1,53 @@
+{
+  "name": "studienplaner-native",
+  "private": true,
+  "version": "11.2.2",
+  "description": "Lokaler, plattformübergreifender Studienplaner",
+  "author": "Duc",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0Duc0/Uni_Goettingen_Studienplaner.git"
+  },
+  "homepage": "https://github.com/0Duc0/Uni_Goettingen_Studienplaner",
+  "bugs": {
+    "url": "https://github.com/0Duc0/Uni_Goettingen_Studienplaner/issues"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "check": "npm run check:release && npm run check:regulations && npm run test && npm run build",
+    "check:regulations": "node scripts/check-regulation-sources.mjs",
+    "check:release": "node scripts/check-release-config.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "bundle:mac": "tauri build --bundles dmg",
+    "bundle:windows": "tauri build --bundles nsis"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2.8.4",
+    "@tauri-apps/plugin-fs": "^2",
+    "@tauri-apps/plugin-opener": "^2.7.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^6.0.2",
+    "happy-dom": "^21.0.4",
+    "typescript": "~6.0.3",
+    "vite": "^8.0.16",
+    "vitest": "^5.1.0"
+  }
+}

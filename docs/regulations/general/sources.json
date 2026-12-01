@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-11-06",
+  "sources": [
+    {
+      "id": "goettingen-apo-2026",
+      "title": "Allgemeine Prüfungsordnung (APO), konsolidierte Fassung mit Änderung AM I 16 vom 12.05.2026",
+      "url": "https://www.uni-goettingen.de/de/672631.html",
+      "file": "APO-2026.pdf",
+      "sha256": "3e3e96dcd3188bc9e2fe7d64773dfd1c4af94a828ba3652d46fc30f5f322db61",
+      "notes": "§§ 6, 16, 16a und 16b geprüft. Ergänzende fachliche Prüfungsordnungen können abweichen. Die URL endet auf .html, liefert aber das amtliche PDF."
+    }
+  ]
+}

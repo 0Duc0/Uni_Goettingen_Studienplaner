@@ -1,0 +1,235 @@
+{
+  "checkedAt": "2026-11-06",
+  "sources": [
+    {
+      "id": "bwl-neue-psto-2026",
+      "title": "BWL: Prüfungs- und Studienordnung für Ihren Studiengang ab WiSe 2026/2027 inkl. Studienverlaufsplan",
+      "url": "https://www.uni-goettingen.de/de/document/download/d8559f0b193454a363ad468d66a84b3b.pdf/Neue%20Ordnung_BA%20BWL_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/d8559f0b193454a363ad468d66a84b3b.pdf/Neue%20Ordnung_BA%20BWL_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung.pdf",
+      "file": "bwl-neue-psto-2026.pdf",
+      "sha256": "b6eb22ff51085ceac27056049e333210e8fd9c259df2fe3957480e08d3dad637",
+      "sizeBytes": 888923,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709081.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "bwl-modulverzeichnis-neu-2026",
+      "title": "BWL: Modulverzeichnis für Ihren Studiengang ab WiSe 2026/2027 inkl. Curriculum",
+      "url": "https://www.uni-goettingen.de/de/document/download/e8ff08a5393a2345288076259b701e57.pdf/MT_Bachelor_Studiengang_Betriebswirtschaftslehre_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130748_1_de-5.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/e8ff08a5393a2345288076259b701e57.pdf/MT_Bachelor_Studiengang_Betriebswirtschaftslehre_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130748_1_de-5.pdf",
+      "file": "bwl-modulverzeichnis-neu-2026.pdf",
+      "sha256": "6158f686d6da91da1ed175d6b99241d10c8253294d607e1fe98019ccd325c203",
+      "sizeBytes": 1469345,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709081.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "bwl-wechselbestimmungen-2026",
+      "title": "BWL: Übersicht zur Übernahme bisheriger Studienleistungen (Wechselbestimmungen)",
+      "url": "https://www.uni-goettingen.de/de/document/download/aeac36ad75df79792e91fce000706605.pdf/Wechselbestimmungen%20BA%20BWL_2026_07_16_Website.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/aeac36ad75df79792e91fce000706605.pdf/Wechselbestimmungen%20BA%20BWL_2026_07_16_Website.pdf",
+      "file": "bwl-wechselbestimmungen-2026.pdf",
+      "sha256": "f64ec376dc49f1d3d86baebdb837a4387fbb83d6494db9d323d5281d8d23727e",
+      "sizeBytes": 93493,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709081.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "bwl-uebergangsordnung-2026",
+      "title": "BWL: Übergangsordnung für bisherige PStO",
+      "url": "https://www.uni-goettingen.de/de/document/download/ea1445bb45c68bb5a46aa0ff7c5e14fa.pdf/%C3%9Cbergangsordnung_Betriebswirtschaftslehre_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung%20(002).pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/ea1445bb45c68bb5a46aa0ff7c5e14fa.pdf/%C3%9Cbergangsordnung_Betriebswirtschaftslehre_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung%20(002).pdf",
+      "file": "bwl-uebergangsordnung-2026.pdf",
+      "sha256": "d989e42b306b43368536e0f92cd38fbcd6d6869caf1149998ff32ad6ec9e0b39",
+      "sizeBytes": 61291,
+      "notes": "Studienbeginn vor 01.10.2026; Prüfungen nach bisheriger Ordnung letztmals SoSe 2029."
+    },
+    {
+      "id": "winf-neue-psto-2026",
+      "title": "WINF: Prüfungs- und Studienordnung für Ihren Studiengang ab WiSe 2026/2027 inkl. Studienverlaufsplan",
+      "url": "https://www.uni-goettingen.de/de/document/download/c08be35e335f545778640a4c82317c7c.pdf/Neue%20Ordnung_BA%20WINF_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/c08be35e335f545778640a4c82317c7c.pdf/Neue%20Ordnung_BA%20WINF_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung.pdf",
+      "file": "winf-neue-psto-2026.pdf",
+      "sha256": "6e86fee1bd1cdf2ef148aa4131ff54c491674d3aaabd1f7fa7852d222d537b23",
+      "sizeBytes": 925746,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709084.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "winf-modulverzeichnis-neu-2026",
+      "title": "WINF: Modulverzeichnis für Ihren Studiengang ab WiSe 2026/2027 inkl. Curriculum",
+      "url": "https://www.uni-goettingen.de/de/document/download/9cfd1e0158c93d2e99437a40bcaed90a.pdf/MT_Bachelor_Studiengang_Wirtschaftsinformatik_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130800_1_de-2.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/9cfd1e0158c93d2e99437a40bcaed90a.pdf/MT_Bachelor_Studiengang_Wirtschaftsinformatik_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130800_1_de-2.pdf",
+      "file": "winf-modulverzeichnis-neu-2026.pdf",
+      "sha256": "5602c2c9bac095edc9006a04c71152289d6cb02acb9736ba61dedefd4aefc855",
+      "sizeBytes": 1414777,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709084.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "winf-wechselbestimmungen-2026",
+      "title": "WINF: Übersicht zur Übernahme bisheriger Studienleistungen (Wechselbestimmungen)",
+      "url": "https://www.uni-goettingen.de/de/document/download/601e0bc0d09ab765cbe395f4f69c10bd.pdf/Wechselbestimmungen%20BA%20WINF_20260610.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/601e0bc0d09ab765cbe395f4f69c10bd.pdf/Wechselbestimmungen%20BA%20WINF_20260610.pdf",
+      "file": "winf-wechselbestimmungen-2026.pdf",
+      "sha256": "d4f955994476c2c2697a09d6c75288bd4061b012f55959427f6b6ae93c3f5408",
+      "sizeBytes": 82080,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709084.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "winf-uebergangsordnung-2026",
+      "title": "WINF: Übergangsordnung für bisherige PStO",
+      "url": "https://www.uni-goettingen.de/de/document/download/7613668e87fca5c9777d28b11dd4824b.pdf/%C3%9Cbergangsordnung_Wirtschaftsinformatik_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/7613668e87fca5c9777d28b11dd4824b.pdf/%C3%9Cbergangsordnung_Wirtschaftsinformatik_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung.pdf",
+      "file": "winf-uebergangsordnung-2026.pdf",
+      "sha256": "cbb94ee1a8918744fcb56b3b90093eef12854fa6b74e1db22295810fdf83fc08",
+      "sizeBytes": 51185,
+      "notes": "Studienbeginn vor 01.10.2026; Prüfungen nach bisheriger Ordnung letztmals SoSe 2029."
+    },
+    {
+      "id": "wipaed-neue-psto-2026",
+      "title": "WIPAED: Prüfungs- und Studienordnung für Ihren Studiengang ab WiSe 2026/2027 inkl. Studienverlaufsplan",
+      "url": "https://www.uni-goettingen.de/de/document/download/0fb3353d6c93731a14ee94b241b73dfb.pdf/Neue%20Ordnung_BA%20Wip%C3%A4d_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/0fb3353d6c93731a14ee94b241b73dfb.pdf/Neue%20Ordnung_BA%20Wip%C3%A4d_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung.pdf",
+      "file": "wipaed-neue-psto-2026.pdf",
+      "sha256": "3500e669cf58cd85db8ba5aa74d89566a57ba12ad5c73a973ce89479f368677d",
+      "sizeBytes": 857306,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709087.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "wipaed-modulverzeichnis-neu-2026",
+      "title": "WIPAED: Modulverzeichnis für Ihren Studiengang ab WiSe 2026/2027 inkl. Curriculum",
+      "url": "https://www.uni-goettingen.de/de/document/download/a9eccb6d1e2a541e35d5d51278962d98.pdf/MT_Bachelor_Studiengang_Wirtschaftspaedagogik_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130801_1_de-1.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/a9eccb6d1e2a541e35d5d51278962d98.pdf/MT_Bachelor_Studiengang_Wirtschaftspaedagogik_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130801_1_de-1.pdf",
+      "file": "wipaed-modulverzeichnis-neu-2026.pdf",
+      "sha256": "b6f6927db4cac4ed145b08a7da7ac412cb33da575250fcbc6865244eeb5f7ac1",
+      "sizeBytes": 830379,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709087.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "wipaed-wechselbestimmungen-2026",
+      "title": "WIPAED: Übersicht zur Übernahme bisheriger Studienleistungen (Wechselbestimmungen)",
+      "url": "https://www.uni-goettingen.de/de/document/download/8bedc7e3ba6ce6028e1a2d66433680f8.pdf/Wechselbestimmungen%20BA%20WIP%C3%84D_20260611.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/8bedc7e3ba6ce6028e1a2d66433680f8.pdf/Wechselbestimmungen%20BA%20WIP%C3%84D_20260611.pdf",
+      "file": "wipaed-wechselbestimmungen-2026.pdf",
+      "sha256": "b1a402d59e014b15ffca0382397a0e55b3a6b9ca925ed4a27afc4b3f34f696a1",
+      "sizeBytes": 83318,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709087.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "wipaed-uebergangsordnung-2026",
+      "title": "WIPAED: Übergangsordnung für bisherige PStO",
+      "url": "https://www.uni-goettingen.de/de/document/download/aa291655fdc4c7af66feae08bfbeb916.pdf/%C3%9Cbergangsordnung_Wirtschaftsp%C3%A4dagogik_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung_2.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/aa291655fdc4c7af66feae08bfbeb916.pdf/%C3%9Cbergangsordnung_Wirtschaftsp%C3%A4dagogik_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung_2.pdf",
+      "file": "wipaed-uebergangsordnung-2026.pdf",
+      "sha256": "df24ec241760fca563115a7f6a7c3eb080f8b28b50736ed597a1e002247b95ea",
+      "sizeBytes": 45443,
+      "notes": "Studienbeginn vor 01.10.2026; Prüfungen nach bisheriger Ordnung letztmals SoSe 2029."
+    },
+    {
+      "id": "vwl-neue-psto-2026",
+      "title": "VWL: Prüfungs- und Studienordnung für Ihren Studiengang ab WiSe 2026/2027 inkl. Studienverlaufsplan",
+      "url": "https://www.uni-goettingen.de/de/document/download/ee04c3bb7c99083b41a15bfa9cf1add4.pdf/BA%20VWL%20Mono_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung%20-%20Kopie.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/ee04c3bb7c99083b41a15bfa9cf1add4.pdf/BA%20VWL%20Mono_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung%20-%20Kopie.pdf",
+      "file": "vwl-neue-psto-2026.pdf",
+      "sha256": "1a84630f85956cdadbdbf7c9c3325185691deabb96628e8ecf581d0666e2cde3",
+      "sizeBytes": 820688,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709090.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "vwl-modulverzeichnis-neu-2026",
+      "title": "VWL: Modulverzeichnis für Ihren Studiengang ab WiSe 2026/2027 inkl. Curriculum",
+      "url": "https://www.uni-goettingen.de/de/document/download/c61377cdbfacd648da503d1e4d2386d4.pdf/MT_Bachelor_Studiengang_Volkswirtschaftslehre_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130774_1_de-3.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/c61377cdbfacd648da503d1e4d2386d4.pdf/MT_Bachelor_Studiengang_Volkswirtschaftslehre_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130774_1_de-3.pdf",
+      "file": "vwl-modulverzeichnis-neu-2026.pdf",
+      "sha256": "be6567275d73ea0a80593a216eda3c0f2f14e9313110ca7fd35dbc438d0a2978",
+      "sizeBytes": 1434103,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709090.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "vwl-wechselbestimmungen-2026",
+      "title": "VWL: Übersicht zur Übernahme bisheriger Studienleistungen (Wechselbestimmungen)",
+      "url": "https://www.uni-goettingen.de/de/document/download/5767be3a4afac3b066c39be9b5eee44b.pdf/Wechselbestimmungen%20BA%20VWL_20260608.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/5767be3a4afac3b066c39be9b5eee44b.pdf/Wechselbestimmungen%20BA%20VWL_20260608.pdf",
+      "file": "vwl-wechselbestimmungen-2026.pdf",
+      "sha256": "e2f88f70263ef055a230dee92705c752f0eef21fdff7a1b117ef34a929d855b2",
+      "sizeBytes": 79375,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709090.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "vwl-uebergangsordnung-2026",
+      "title": "VWL: Übergangsordnung für bisherige PStO",
+      "url": "https://www.uni-goettingen.de/de/document/download/4eb112294290091c9ef9ee0a6c2a7dfc.pdf/%C3%9Cbergangsordnung_Volkswirtschaftslehre_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/4eb112294290091c9ef9ee0a6c2a7dfc.pdf/%C3%9Cbergangsordnung_Volkswirtschaftslehre_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung.pdf",
+      "file": "vwl-uebergangsordnung-2026.pdf",
+      "sha256": "92a47cb58eae0eeb0233072c46ba45e71644e7b1a8b94b3378d196333c109feb",
+      "sizeBytes": 63348,
+      "notes": "Studienbeginn vor 01.10.2026; Prüfungen nach bisheriger Ordnung letztmals SoSe 2029."
+    },
+    {
+      "id": "sds-neue-psto-2026",
+      "title": "SDS: Prüfungs- und Studienordnung für Ihren Studiengang ab WiSe 2026/2027 inkl. Studienverlaufsplan",
+      "url": "https://www.uni-goettingen.de/de/document/download/a947c9105170d1dccce58c5252952f3b.pdf/Neue%20Ordnung_BA%20SDS_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/a947c9105170d1dccce58c5252952f3b.pdf/Neue%20Ordnung_BA%20SDS_neues%20Konzept%20ab%20WiSe%202026%2027_Ver%C3%B6ffentlichung.pdf",
+      "file": "sds-neue-psto-2026.pdf",
+      "sha256": "45f78b8f09805945588eeb4075baea326738ec450d69d1fb5f72e6129e48c163",
+      "sizeBytes": 1586211,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709093.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "sds-modulverzeichnis-neu-2026",
+      "title": "SDS: Modulverzeichnis für Ihren Studiengang ab WiSe 2026/2027 inkl. Curriculum",
+      "url": "https://www.uni-goettingen.de/de/document/download/407712fa332ee9a2f5a98ddc554b31ef.pdf/MT_Bachelor_Studiengang_Sustainable_Development_Studies_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130773_1_de-4.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/407712fa332ee9a2f5a98ddc554b31ef.pdf/MT_Bachelor_Studiengang_Sustainable_Development_Studies_neu_Pruefungs_und_Studienordnung_ab_Wintersemester_2026_27_130773_1_de-4.pdf",
+      "file": "sds-modulverzeichnis-neu-2026.pdf",
+      "sha256": "3c76315c2d4b8bdefa0a3ccc48ebfdc45c149f32726e466b285a4db3f332770c",
+      "sizeBytes": 1570223,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709093.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "sds-wechselbestimmungen-2026",
+      "title": "SDS: Übersicht zur Übernahme bisheriger Studienleistungen (Wechselbestimmungen)",
+      "url": "https://www.uni-goettingen.de/de/document/download/34e03b6726f969fa2cb73bdd289315f7.pdf/Wechselbestimmungen%20BA%20SDS_20260610.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/34e03b6726f969fa2cb73bdd289315f7.pdf/Wechselbestimmungen%20BA%20SDS_20260610.pdf",
+      "file": "sds-wechselbestimmungen-2026.pdf",
+      "sha256": "631099c3f60112c8ba4e84bfd8510534f0019792b7a386b2f4c150ce6c4dd419",
+      "sizeBytes": 72683,
+      "notes": "Offiziell verlinkt unter https://www.uni-goettingen.de/de/709093.html; Gültigkeit ab WiSe 2026/27 bzw. Wechselbestimmungen."
+    },
+    {
+      "id": "sds-uebergangsordnung-2026",
+      "title": "SDS: Übergangsordnung für bisherige PStO",
+      "url": "https://www.uni-goettingen.de/de/document/download/a7e2917768f539fab1c41565cd86a24d.pdf/%C3%9Cbergangsordnung_Sustainable%20Development%20Studies_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/a7e2917768f539fab1c41565cd86a24d.pdf/%C3%9Cbergangsordnung_Sustainable%20Development%20Studies_ab%20WiSe%2026_27_Ver%C3%B6ffentlichung.pdf",
+      "file": "sds-uebergangsordnung-2026.pdf",
+      "sha256": "03cc497a2892cdafa2867c6abdb6cb51c46a4f853991ed3243d342036adcd9c4",
+      "sizeBytes": 65419,
+      "notes": "Studienbeginn vor 01.10.2026; Prüfungen nach bisheriger Ordnung letztmals SoSe 2029."
+    },
+    {
+      "id": "01-RPO-BA-2026",
+      "title": "Rahmenprüfungs- und Studienordnung Bachelor WiWi, ab WiSe 2026/27",
+      "url": "https://www.uni-goettingen.de/de/document/download/9ab9528ad3b2a7d66d033d99c397f78c.pdf/RPO%20BA%20neu%20ab%20WiSe%2026_27.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/9ab9528ad3b2a7d66d033d99c397f78c.pdf/RPO%20BA%20neu%20ab%20WiSe%2026_27.pdf",
+      "file": "01-RPO-BA-2026.pdf",
+      "sha256": "a2a1bf8b6f44dcaa1158334fccfe7860f0580b64ef2a9dd7344c57db4cb7a481",
+      "sizeBytes": 57339,
+      "notes": ""
+    },
+    {
+      "id": "02-RPO-BA-Uebergang-vor-2026-10-01",
+      "title": "RPO-Übergang: Übersicht der Änderungen für bisher Immatrikulierte",
+      "url": "https://www.uni-goettingen.de/de/document/download/def4363cc0614dd5948e761138db11ba.pdf/%C3%9Cbersicht%20RPO-%C3%84nderungen%20bei%20Studienbeginn%20vor%2001.10.26_final.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/def4363cc0614dd5948e761138db11ba.pdf/%C3%9Cbersicht%20RPO-%C3%84nderungen%20bei%20Studienbeginn%20vor%2001.10.26_final.pdf",
+      "file": "02-RPO-BA-Uebergang-vor-2026-10-01.pdf",
+      "sha256": "42169057da002550e22ecc29d462c21f2d0790ff1c00dbcd2b4effbecc9053f6",
+      "sizeBytes": 30812,
+      "notes": "Beratungsübersicht, keine eigenständige Prüfungsordnung."
+    },
+    {
+      "id": "wirtschaft-bachelor-modulverzeichnis-uebergang-2026",
+      "title": "Gemeinsames Modulverzeichnis Bachelor Wirtschaftswissenschaftliche Fakultät, 35. Fassung",
+      "url": "https://www.uni-goettingen.de/de/document/download/e410a0698fe6113277216548e1327334.pdf/MT_Bachelor_Studiengaenge_der_Wirtschaftswissenschaftlichen_Fakultaet_3130_35_de-2.pdf",
+      "resolvedUrl": "https://www.uni-goettingen.de/de/document/download/e410a0698fe6113277216548e1327334.pdf/MT_Bachelor_Studiengaenge_der_Wirtschaftswissenschaftlichen_Fakultaet_3130_35_de-2.pdf",
+      "file": "wirtschaft-bachelor-modulverzeichnis-uebergang-2026.pdf",
+      "sha256": "93dee2335036003039ea78ede7ed9a1ef49265215aa49d658abb3faa7e023a69",
+      "sizeBytes": 1175167,
+      "notes": "Auf Übergangsseiten offiziell verlinkt; Studiengang und Modulversion innerhalb des PDF beachten."
+    }
+  ]
+}

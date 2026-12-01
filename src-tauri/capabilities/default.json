@@ -1,0 +1,17 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the main window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-destroy",
+    "dialog:allow-open",
+    "dialog:allow-save",
+    "fs:allow-open",
+    "fs:allow-read",
+    "fs:allow-fstat",
+    "fs:allow-write-text-file",
+    { "identifier": "opener:allow-open-url", "allow": [{ "url": "https://www.uni-goettingen.de/**" }] }
+  ]
+}

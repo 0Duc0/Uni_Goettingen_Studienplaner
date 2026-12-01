@@ -1,0 +1,244 @@
+#STUDIENPLANER-ERWEITERUNG-V2
+#META type=PROFILE
+#META id=goe-2fba-studium-generale
+#META origin=BUNDLED
+#META degree=goe-2fba
+#META credits=36
+#META degreeLevel=BACHELOR
+#META targetCredits=180
+#META regularSemesters=6
+#META initialSemesters=6
+#META bundledExample=true
+#META variant=current|Geltende Profilstruktur|Allgemeiner Professionalisierungsbereich.
+#META note=Allgemeine Profiloption im Professionalisierungsbereich. Sie ersetzt keine fachinterne Vertiefungswahl.
+#META moduleCatalog=goettingen-module-handbooks-2026
+program=Allgemeiner Professionalisierungsbereich (studium generale) – Zwei-Fächer-Bachelor Göttingen
+description=Allgemeiner Professionalisierungsbereich des Zwei-Fächer-Bachelors: 18 C Optionalbereich und 18 C Schlüsselkompetenzen. Er ist von den fachinternen Vertiefungen beider Fächer getrennt.
+version=3.0
+author=Duc
+date=2026-08-06
+profile.A.name=Allgemeiner Professionalisierungsbereich
+profile.A.description=18 C Optionalbereich und 18 C Schlüsselkompetenzen.
+profile.A.area.Schlüsselkompetenzen=18;18;10;Module aus dem jeweils zulässigen universitätsweiten Angebot.;
+profile.A.area.Optionalbereich=18;18;20;Frei wählbare zulässige Module. Ein Modul darf im Abschluss nur einmal zählen.;
+profile.B.name=Allgemeiner Professionalisierungsbereich
+profile.B.description=18 C Optionalbereich und 18 C Schlüsselkompetenzen.
+profile.B.area.Schlüsselkompetenzen=18;18;10;Module aus dem jeweils zulässigen universitätsweiten Angebot.;
+profile.B.area.Optionalbereich=18;18;20;Frei wählbare zulässige Module. Ein Modul darf im Abschluss nur einmal zählen.;
+
+code;name;credits;sws;offered;category;grading;color;description;edition;defaultA;eligibleA;defaultB;eligibleB
+SK.FS.EN-B2-2;Englisch Mittelstufe II – B2.2;6;4;Nach Angebot;Schlüsselkompetenzen;PASS_FAIL;green;Beispiel aus dem fächerübergreifenden Schlüsselkompetenzangebot. Zulässigkeit im eigenen Studienverlauf prüfen.;COMMON;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich
+SK.FS.EN-FW-C1-1;Business English I – C1.1;6;4;Nach Angebot;Schlüsselkompetenzen;PASS_FAIL;green;Beispiel aus dem fächerübergreifenden Schlüsselkompetenzangebot. Zulässigkeit im eigenen Studienverlauf prüfen.;COMMON;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich
+SK.IKG-ISZ.07;Klausuren vorbereiten und schreiben;3;1;Nach Angebot;Schlüsselkompetenzen;PASS_FAIL;green;Beispiel aus dem fächerübergreifenden Schlüsselkompetenzangebot. Zulässigkeit im eigenen Studienverlauf prüfen.;COMMON;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich
+SK.IKG-ISZ.38;Akademisches Argumentieren;4;1;Nach Angebot;Schlüsselkompetenzen;PASS_FAIL;green;Beispiel aus dem fächerübergreifenden Schlüsselkompetenzangebot. Zulässigkeit im eigenen Studienverlauf prüfen.;COMMON;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich
+SK.IKG-ISZ.62;Referate und Präsentationen halten;6;2;Nach Angebot;Schlüsselkompetenzen;PASS_FAIL;green;Beispiel aus dem fächerübergreifenden Schlüsselkompetenzangebot. Zulässigkeit im eigenen Studienverlauf prüfen.;COMMON;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich
+SK.IKG-ISZ.64;KI beim Lesen und Schreiben akademischer Texte sinnvoll einsetzen;6;2;Nach Angebot;Schlüsselkompetenzen;PASS_FAIL;green;Beispiel aus dem fächerübergreifenden Schlüsselkompetenzangebot. Zulässigkeit im eigenen Studienverlauf prüfen.;COMMON;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich
+SQ.SoWi.21;Projektmanagement;4;2;Nach Angebot;Schlüsselkompetenzen;PASS_FAIL;green;Beispiel aus dem fächerübergreifenden Schlüsselkompetenzangebot. Zulässigkeit im eigenen Studienverlauf prüfen.;COMMON;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich
+SQ.SoWi.30;Studienorganisation und Zeitmanagement;4;2;Nach Angebot;Schlüsselkompetenzen;PASS_FAIL;green;Beispiel aus dem fächerübergreifenden Schlüsselkompetenzangebot. Zulässigkeit im eigenen Studienverlauf prüfen.;COMMON;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich;Schlüsselkompetenzen;Schlüsselkompetenzen|Optionalbereich
+SK.Bio.321;Einführung in die anthropologische Skelettdiagnose;3;3;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Bio.322;Brandbestattungen;3;3;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.EuZ.10;Grundlagenmodul: Einführung in Europakompetenzen;3;1;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IIA.01;Ansätze und Konzepte von Beratung in interkulturellen Kontexten;5;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.01;Interkulturelles Kompetenztraining - Einführung;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.01Ex;Interkulturelles Kompetenztraining (für internationale Studierende);4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.02;Intercultural Competence - Introduction (English Language);4;1;irregular intervals;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.02Ex;Trainings on intercultural competence (for international students);4;1;Nach Modulangebot;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.03;Interkulturelles Kompetenztraining - Fokus Chinesisch-Westliche Kulturbeziehungen;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.03Ex;Interkulturelles Kompetenztraining - Fokus Chinesisch-Westliche Kulturbeziehungen;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.04;Interkulturelle Kompetenz – Vorbereitung auf Auslandssemester;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.05;Interkulturelle Kompetenz: Trainingsdesign - Didaktik und Methodik für interkulturelle Trainings;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.05Ex;Trainingsdesign - Methoden und Didaktik für interkulturelle Trainings;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.06;Re-Entry – Interkulturelle Kompetenzen nach dem Auslandssemester;6;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.07;Intercultural Teams - Game-based learning - English language;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.08;Intercultural Teams – Game based learning (English language);3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.09;Reflexion Interkultureller Kompetenzen durch Portfolio;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.09Ex;Reflexion Interkultureller Kompetenzen durch Portfolio-Benotet;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.10;TeamTeaching Interkulturelle Kompetenzen - Projektbezogen;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.11;Interkulturelle Kompetenz – Methodenwerkstatt;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.12-1;Interkulturelles Kompetenztraining - Fokus: Arab*isch-West*liche Perspektiven (Joint Classroom Format);6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.15;Serious Games for Intercultural Competence;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.16;Intercultural Competence in Virtual Exchange (English Language);6;2;Nach Modulangebot;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.02;Vom Lesen zum Schreiben akademischer Texte für Bachelor-Studierende;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.03;Vom Lesen zum Schreiben akademischer Texte für Master-Studierende;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.08;Bewerbungen schreiben für Praktika und Masterstudienplätze;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.11;Akademisches Schreiben in den Geisteswissenschaften und der Theologie (für BachelorStudierende);4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.12;Akademisches Schreiben in den Geisteswissenschaften und der Theologie (für Master-Studierende);4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.13;Akademische Schreibpartnerschaften;4;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.16;Web-spezifisches Schreiben;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.19;Exposés verfassen;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.21;Populärwissenschaftliches Schreiben;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.24;Bewerbungen schreiben für Jobs;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.30;Einführung ins Texten im Beruf - Linguistische Grundlagen;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.33;Einführung in die Schreibprozessforschung und -didaktik;5;2;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.34;Beratung und Schreibberatung;5;2;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.35;Einführung in die Didaktik mehrsprachigen Schreibens;5;2;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.40;Akademisches Schreiben und Handeln in mehrsprachigen Kontexten in den Geistes- und Sozialwissenschaften;6;2;Nach Modulangebot;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.45;Akademisches Schreiben in den Rechtswissenschaften im mehrsprachigen Kontext (MultiConText);3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.46;ProText: Praktikum;3;0;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.47;ProText: Praxisstudien;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.48;Akademisches Schreiben und Präsentieren in den Naturwissenschaften: deutsch, englisch, mehrsprachig... (für Bachelor-Studierende);6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.49;Akademisches Schreiben und Präsentieren in den Naturwissenschaften: deutsch, englisch, mehrsprachig... (für Master-Studierende);6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.50;Praktikum zur Schreibberatung;5;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.53a;Journalistisches Schreiben (Version A);3;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.53b;Journalistisches Schreiben (Version B);6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.57;Essays schreiben;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.58;Schreiben in den Sozialen Medien;4;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.59;Referate und Präsentationen halten;5;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.60;Reflektierte Social Media Praxis: Praktikum;2;0;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.61;Reflektierte Social Media Praxis: Community Management;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.NL.01;Niederländisch I [A2];4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.NL.01Ex;Niederländisch I [A2];4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.NL.02;Niederländisch II [B1];4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.NL.02Ex;Niederländisch II [B1];4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.NL.03;Niederländisch III [B2];4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.NL.03Ex;Niederländisch III [B2];4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.NL.04;Aussprache- und Übersetzungsübung;2;1;jedes Semester zweimal;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.NL.05;Niederländischsprachige Literatur;4;2;jedes Semester;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-FoLL.01;Forschungsorientiertes Lernen - Projektbezogen;6;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-Lehr.01;Studienrelevanter Auslandsaufenthalt;10;0;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-Lit.01;Sprache und Kognition – Short-TermProgramm;3;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-Lit.02;Sprache und Kognition – Short-TermProgramm - Intensiv;5;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-Tan.01;Lerntandems - Projektbezogen;3;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-VML.1a;Visual and Media Literacy;3;2;jedes Semester;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-VML.1b;Visual and Media Literacy - mit Hausarbeit;5;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.01;Tätigkeit in der studentischen Selbstverwaltung der Philosophischen Fakultät;6;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.02;Tätigkeit in der akademischen Selbstverwaltung der Philosophischen Fakultät;6;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.03;Tätigkeit als studentische(r) Tutor(in) an der Philosophischen Fakultät;6;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.04;Tätigkeit als Tutor(in) während der Orientierungsphase an der Philosophischen Fakultät;4;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.05;Studentisches Mentoring;6;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.20;Kommunikation und Geschlecht;3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.23;Diversity-Kompetenz;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.25;„Diversitorium“ - Qualifizierung für Tutor*innen;3;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.26;„Diversitorium“ - Qualifizierung für Tutor*innen;6;4;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.50;Berufsqualifizierendes Praktikum für Studierende der Geistes- und Kulturwissenschaften I;6;0;jedes Semester;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.78;Einführung in die Systemakkreditierung des Qualitätssicherungverfahrens – Fächerkultur Geistes- und Kulturwissenschaften;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IIA.02;Analytischer Zugang zu Lehr- und Lernprozessen in interkulturellen Kontexten;5;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IIA.03;Lernfelder für Deutsch als Zielsprache in Sprachlernberatungen;5;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IIA.04;Praktikum für das Beraten in interkulturellen Kontexten;3;0;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.63;Autoethnographisches Schreiben;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-FIT.01;Interkulturelle Kompetenzen im Arbeitsumfeld;4;1;Nach Modulangebot;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-FIT.02;Interkulturalität im Arbeitsumfeld: Kompetenzen, Kommunikation und Konfliktlösung;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-FIT.03;Interkulturelle Kompetenzen für das Studium;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-FIT.04;Erfolgreich kommunizieren im Studium – den Hochschulalltag kommunikativ meistern;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-FIT.05;Sprache als Schlüssel zum Erfolg: Kommunikative Kompetenzen für Auswahlverfahren;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-FIT.06;Future Skills für die Arbeitswelt von morgen;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-FIT.07;Kommunikationsfähigkeit am Arbeitsplatz;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.17;Empirische Daten verschriftlichen;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.18;Wissenschaftssprache für das akademische Schreiben;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IIA.05;Vermittlung von KI-Kompetenzen für Fremdsprachenerwerbsprozesse;5;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.56;Strategien für das akademische Schreiben;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.65;Counterspeech gegen Online-Hatespeech – schreibend digitale Zivilcourage zeigen;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.56;Ehrenamtliche Tätigkeit;6;0;nach Angebot;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.DU.001;Decolonizing University;3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-IKK.12;Interkulturelles Kompetenztraining Fokus: Arab*isch-West*liche Kulturbeziehungen;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.10;Akademisches Schreiben in den Rechtswissenschaften;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.14;Akademisches Schreiben in den Sozialwissenschaften;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.20;Effizient und adressatenorientiert schreiben im Beruf;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.51;Abschlussarbeiten schreiben in den Geisteswissenschaften und der Theologie;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.52;Populärwissenschaftliches Schreiben II: Dinge des Wissens;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.55;Digitale Schreibtools: Das eigene Schreiben analysieren und optimieren;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-Ku.01;Objektseminar - Grundlagen: Techniken und Methoden objektbasierter Forschung;12;4;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-Ku.01a;Objektseminar - Grundlagen: Techniken und Methoden objektbasierter Forschung, Teil I;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-Ku.01b;Objektseminar - Grundlagen: Techniken und Methoden objektbasierter Forschung, Teil II;6;2;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil-Ku.02;Geschichte und Theorie wissenschaftlicher Objekte;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.16;Film Production;6;3;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.04;Referate und Präsentationen vorbereiten und halten für Bachelor-Studierende;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.05;Referate und Präsentationen vorbereiten und halten für Master-Studierende;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.22;Essays schreiben in den Geistes- und Sozialwissenschaften;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.28;Einen eigenen wissenschaftlichen Stil entwickeln;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.36;Praktikum zur Schreibberatung;4;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.37;Abschlussprojekt Schreibberatung;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.41;Die medizinische Dissertation planen und vorbereiten;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.43;Preparing Presentations Across Languages (MultiConText);4;1;Nach Modulangebot;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.44;Reading and handling scientific literature in several languages for the own academic text (MultiConText);3;1;Nach Modulangebot;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.54;Schreiben in den Sozialen Medien;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.06;Mitschreiben, protokollieren und berichten im Studium;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.09;Akademisches Schreiben und Präsentieren in den Naturwissenschaften: deutsch, englisch, mehrsprachig...;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.15;Journalistisches Schreiben I;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.23;Zusammenfassungen, Abstracts, Rezensionen schreiben;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.25;Journalistisches Schreiben II;3;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.27;Akademisches Schreiben in den Sozialwissenschaften: deutsch, englisch, mehrsprachig, ...;4;1;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.IKG-ISZ.42;Understanding and Producing Texts in Multilingual Contexts (MultiConText);3;1;Nach Modulangebot;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.21;Konfliktmanagement;3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.22;Moderationstechniken;3;2;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.54;Praxismodul Projektmanagement I;6;2;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.55;Praxismodul Projektmanagement II;4;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.57;Projektmanagement;3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.58;Veranstaltungsmanagement;3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.59;Praxismodul Veranstaltungsmanagement;8;2;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.72;Betriebswirtschaftslehre für Studierende der Geistes- und Kulturwissenschaften;6;4;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.73;Zeitmanagement;3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.74;Studienorganisation in den Geistes- und Kulturwissenschaften;3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.75;Öffentlichkeitsarbeit für Studierende der Geistesund Kulturwissenschaften;4;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.76;Hochschule verstehen - Einführung in die Hochschul- und Universitätsgeschichte;3;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Phil.77;Teamarbeit für Studierende der Geistes- und Kulturwissenschaften;3;1;unregelmäßig;Optionalbereich;PASS_FAIL;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Erz.010;Pädagogisches Handeln und Professionalität: Theorie(n), Geschichte(n), Felder;10;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Eth.371b;Sprachstudium: New Guinea Pidgin;6;4;Es werden mind. 2 Sprachmodule jährlich angeboten (B.Eth.371a-f);Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Eth.371c;Sprachstudium: Pilipino (Filipino);6;4;Es werden mind. 2 Sprachmodule jährlich angeboten (B.Eth.371a-f);Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Eth.371d;Sprachstudium: Swahili;6;4;Es werden mind. 2 Sprachmodule jährlich angeboten (B.Eth.371a-f);Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.GeFo.100;Einführung in die Geschlechterforschung;6;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.GeFo.11;Gender, Selbstorganisation, Teamwork;6;3;jedes Semester;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MIS.706;Moderne indische Sprache - intensiv I;6;4;jährlich;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MIS.709;Moderne indische Sprache - intensiv II;6;4;jährlich;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.02;Seminar "Praxis der empirischen Sozialforschung";4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.03;Einführung in die empirische Sozialforschung;6;7;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.11;Statistik I - Grundlagen der statistischen Datenanalyse;4;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.12;Statistik II - Zusammenhangsanalyse am Beispiel von Wirtschafts- und Sozialstatistik;4;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.13;Statistik III - Multivariate statistische Datenanalyse;4;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.14;Statistik IV (Computergestützte Datenanalyse);4;3;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.21;Computergestützte Datenanalyse I;4;3;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.22;Computergestützte Datenanalyse II;4;3;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.401;Forschungsübung zur quantitativen Sozialforschung;4;2;keine Angabe;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.6;Interpretative Erhebungs- und Auswertungsmethoden;4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Pol.10;Model United Nations;8;3;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Pol.101;Einführung in die Politikwissenschaft;6;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Psy.005S;Wirtschaftspsychologie I und II;8;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Psy.501;Sozialpsychologie;8;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SoWi.1;Einführung ins wissenschaftliche Arbeiten;2;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Sowi.100;Einführung in die Sozialwissenschaften;6;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SoWi.11;Textarten im Studium der Sozialwissenschaften;4;1;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.SoWi.12;Spezifische Themenfelder des wissenschaftlichen Schreibens;4;1;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Sowi.20;Wissenschaft und Ethik;6;2;jedes Wintersemester;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Soz.02a;Einführung in die Sozialstrukturanalyse moderner Gesellschaften;8;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Spo.101;Sportpädagogische Grundlagen und Einführung in die Sportwissenschaften und Kleine Spiele;9;7;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Spo.15;Sport und Geschlecht;6;4;jedes Semester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+M.MZS.5;Qualitative Erhebungs- und Auswertungsmethoden - Überblick;4;3;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Sowi.3;Basiswissen sozialwissenschaftlichen Arbeitens;4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Sowi.4;Basiswissen sozialwissenschaftliches Schreiben – die erste schriftliche (Haus-)Arbeit;4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.WIWI-WB.0006;Kritische Ökonomik;6;2;unregelmäßig;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Ewi.100;Einführung in die Erziehungswissenschaft;12;5;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.IMMS.10;Einführung in die empirische Sozialforschung;6;5;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.IMMS.11;Statistik I;4;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.IMMS.12;Statistik II;4;2;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.IMMS.13;Statistik III;4;3;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.IMMS.21;Computerunterstützte Datenanalyse I;4;3;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.IMMS.22;Computerunterstützte Datenanalyse II;4;3;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.MZS.5;Forschungsübung zur qualitativen Sozialforschung;12;6;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Sowi.600;Internationale Kompetenzen;10;4;jedes Semester;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Soz.02;Einführung in die Sozialstrukturanalyse moderner Gesellschaften;8;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Spo.110;Einführung in die Sportwissenschaften;5;3;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Spo.120;Sozialwissenschaftliche Grundlagen der Sportwissenschaften;8;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Spo.361;Sport und Geschlecht;8;4;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Eth.300B;Ethnologie der Entwicklung und Nachhaltigkeit I;6;2;Mind. jedes vierte Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Eth.300C;Ethnologie der Entwicklung und Nachhaltigkeit II;6;4;Mind. jedes vierte Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.IMMS.30;Seminar "Praxis der qualitativen Sozialforschung";4;2;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.GeFo.08;Genderkompetenz I;4;2;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.GeFo.09;Genderkompetenz II;4;2;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.Spo.02;Trainings- und bewegungswissenschaftliche Grundlagen des Sports;5;3;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;LEGACY;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.JudC.01;Neuhebräisch I;6;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.JudC.02;Neuhebräisch II;6;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.JudC.03;Jüdische Literatur und Schriftauslegung;6;4;s. oben;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.JudC.04;Jüdische Kultur und Geschichte;6;4;s. oben;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.01;Bibelkunde;6;4;jedes Semester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.02;Entstehung und Theologie der biblischen Schriften;6;4;s. oben;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.03;Grundinformation Kirchengeschichte;6;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.04;Die Christlichen Kulturen des Orients;9;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.05;Die orthodoxen Kirchen;9;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.06;Exegese der Bibel - Neues Testament;9;4;s. oben;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.07;Exegese der Bibel - Altes Testament;9;4;s. oben;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.08;Grundwissen Systematische Theologie;6;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.09;Praktische Theologie: Seelsorge / Kasualien / Kirchentheorie;9;4;jedes Wintersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.10;Evangelische Theologie im Diskurs;6;4;jedes Sommersemester;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+B.TheoC.11;Theologische Gender- und Diversity-Forschung;6;4;s. oben;Optionalbereich;NUMERIC;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Theo.01;Tätigkeit in der studentischen Selbstverwaltung der Theologischen Fakultät;4;0;jedes Semester;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
+SK.Theo.02;Tätigkeit in der akademischen Selbstverwaltung der Theologischen Fakultät;4;0;jedes Semester;Optionalbereich;PASS_FAIL;purple;;CURRENT;Nicht angerechnet;Nicht angerechnet|Optionalbereich;Optionalbereich;Optionalbereich
